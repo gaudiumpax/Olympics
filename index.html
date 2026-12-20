@@ -144,13 +144,30 @@ body.ro .ed{display:none!important}
 @media(max-width:640px){header{padding:10px 14px}nav{width:100%;display:grid;grid-template-columns:repeat(4,1fr)}nav button{padding:8px 4px}
   .hero{grid-template-columns:minmax(0,1fr)}.hero .y{grid-row:auto}.who{grid-template-columns:minmax(0,1fr)}.form{grid-template-columns:minmax(0,1fr)}
   .tln button{grid-template-columns:70px minmax(0,1fr)}.opts,.pair{grid-template-columns:minmax(0,1fr)}.tools{grid-template-columns:minmax(0,1fr)}}
+/* records */
+.rtools{grid-template-columns:minmax(0,1fr) 200px}
+.seg [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chk{display:inline-flex!important;align-items:center;gap:8px;font-weight:600;grid-template-columns:none}.chk input{width:20px!important;height:20px;min-height:0!important;accent-color:var(--blue)}
+.recs{display:grid;gap:6px}
+.rec{display:grid;grid-template-columns:minmax(150px,1.1fr) 120px minmax(0,2fr) 170px auto;gap:6px 16px;align-items:center;background:var(--card);box-shadow:0 0 0 1px var(--line);border-radius:12px;padding:10px 14px}
+.rec.is-oly{box-shadow:0 0 0 2px var(--yellow);background:color-mix(in srgb,var(--yellow) 8%,var(--card))}
+.re b{display:block}.re small,.ra small{display:block;color:var(--soft);font-size:14px}.rnote{font-style:italic}
+.rm{font:700 30px/1 "Barlow Condensed",sans-serif;white-space:nowrap}
+.rn{font-weight:650}.lnk{border:0;background:none;padding:0;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.ry{display:grid;gap:4px;justify-items:start}.ry b{font:700 24px/1 "Barlow Condensed",sans-serif}
+.oly{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:999px;background:var(--side);padding:3px 10px 3px 6px;font-size:13px;font-weight:700;color:inherit}
+button.oly:hover{background:var(--line)}
+.dots{display:inline-flex;gap:2px}.dots i{width:7px;height:7px;border-radius:50%}.dots i:nth-child(1){background:var(--blue)}.dots i:nth-child(2){background:var(--yellow)}.dots i:nth-child(3){background:var(--black)}.dots i:nth-child(4){background:var(--green)}.dots i:nth-child(5){background:var(--red)}
+@media(max-width:860px){.rec{grid-template-columns:minmax(0,1fr) auto}.rm{grid-column:2;grid-row:1;text-align:right}.ra{grid-column:1/-1}.ry{grid-column:1/-1;grid-template-columns:auto auto;justify-content:start;align-items:center;gap:10px}.rec>.b{grid-column:1/-1;justify-self:start}.rtools{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){nav{grid-template-columns:repeat(5,1fr)}nav button{font-size:14px;padding:8px 2px}}
+.opts button{font-variant-numeric:tabular-nums}.pgrid .pt{min-height:120px}
 </style>
 </head>
 <body>
 <div id="app">
 <header>
 <h1>Summer Olympics <small id="sub"></small></h1>
-<nav aria-label="Sections"><button id="t-games">Games</button><button id="t-ath">Athletes</button><button id="t-tl">Timeline</button><button id="t-play">Play</button></nav>
+<nav aria-label="Sections"><button id="t-games">Games</button><button id="t-ath">Athletes</button><button id="t-rec">Records</button><button id="t-tl">Timeline</button><button id="t-play">Play</button></nav>
 <div class="row ed" style="margin-left:auto"><button class="b sm" id="exp" type="button">Export backup</button><button class="b sm" id="imp" type="button">Import backup</button></div>
 </header>
 <div class="stripe" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
@@ -187,9 +204,9 @@ $('dyes').onclick=()=>$('dlg').close('y');$('dno').onclick=()=>$('dlg').close('n
 const initials=n=>n.split(/\s+/).filter(Boolean).map(w=>w[0]).slice(0,2).join('').toUpperCase();
 
 /* ---------- storage: IndexedDB in the offline file, library.json on the website ---------- */
-const RO=WEB;let games=[],athletes=[],loaded=false;const urls=new Map();
+const RO=WEB;let games=[],athletes=[],records=[],loaded=false;const urls=new Map();
 let idb=null;
-const idbOpen=()=>new Promise((y,n)=>{const r=indexedDB.open('summer-olympics-library',1);r.onupgradeneeded=()=>{for(const s of['games','athletes','images'])r.result.createObjectStore(s)};r.onsuccess=()=>y(r.result);r.onerror=()=>n(r.error)});
+const idbOpen=()=>new Promise((y,n)=>{const r=indexedDB.open('summer-olympics-library',2);r.onupgradeneeded=()=>{for(const s of['games','athletes','images','records'])if(!r.result.objectStoreNames.contains(s))r.result.createObjectStore(s)};r.onsuccess=()=>y(r.result);r.onerror=()=>n(r.error)});
 const tx=(s,m,f)=>new Promise((y,n)=>{const t=idb.transaction(s,m),o=t.objectStore(s),q=f(o);t.oncomplete=()=>y(q?.result);t.onerror=()=>n(t.error)});
 const getAll=s=>new Promise((y,n)=>{const out=[],q=idb.transaction(s).objectStore(s).openCursor();q.onsuccess=()=>{const c=q.result;if(c){out.push([c.key,c.value]);c.continue()}else y(out)};q.onerror=()=>n(q.error)});
 const db={
@@ -205,14 +222,18 @@ function awrap(id,x){const a={id,name:str(x.name),country:str(x.country),sport:s
   games:(Array.isArray(x.games)?x.games:String(x.games||'').split(/[^0-9]+/)).map(int).filter(y=>y>1800).sort((p,q)=>p-q),
   gold:int(x.gold)||0,silver:int(x.silver)||0,bronze:int(x.bronze)||0,known:str(x.known),photo:typeof x.photo==='string'?x.photo:''};
   a._s=norm([a.name,a.country,a.sport,a.known,...a.games].join(' '));return a}
-const gbody=({_s,id,...b})=>b,abody=({_s,id,...b})=>b;
+function rwrap(id,x){const r={id,sport:str(x.sport)||'Athletics',event:str(x.event),gender:['Men','Women','Mixed'].includes(x.gender)?x.gender:'Men',mark:str(x.mark),athlete:str(x.athlete),country:str(x.country),
+  date:str(x.date),year:int(x.year)||int((str(x.date).match(/\d{4}/)||[])[0])||0,place:str(x.place),olympic:int(x.olympic)||null,notes:str(x.notes)};
+  r._s=norm([r.sport,r.event,r.gender,r.mark,r.athlete,r.country,r.year,r.place,r.notes].join(' '));return r}
+const gbody=({_s,id,...b})=>b,abody=({_s,id,...b})=>b,rbody=({_s,id,...b})=>b;
 async function load(){
   if(WEB){try{const r=await fetch('library.json',{cache:'no-cache'});if(!r.ok)throw 0;const j=await r.json();
       games=(j.games||[]).map(x=>{for(const f of x.figures||[])if(f.data)urls.set(f.id,f.data);return gwrap(x.id||'g-'+x.year,x)});
-      athletes=(j.athletes||[]).map(x=>{if(x.photo&&x.photoData)urls.set(x.photo,x.photoData);return awrap(x.id||'a-'+slug(x.name),x)})}
+      athletes=(j.athletes||[]).map(x=>{if(x.photo&&x.photoData)urls.set(x.photo,x.photoData);return awrap(x.id||'a-'+slug(x.name),x)});
+      records=(j.records||[]).map(x=>rwrap(x.id||'r-'+slug(x.sport+' '+x.gender+' '+x.event),x))}
     catch{toast('Could not load library.json next to this page.')}}
   else{try{idb=await idbOpen();for(const[k,v]of await getAll('images'))urls.set(k,URL.createObjectURL(v));
-      games=(await getAll('games')).map(([k,v])=>gwrap(k,v));athletes=(await getAll('athletes')).map(([k,v])=>awrap(k,v))}
+      games=(await getAll('games')).map(([k,v])=>gwrap(k,v));athletes=(await getAll('athletes')).map(([k,v])=>awrap(k,v));records=(await getAll('records')).map(([k,v])=>rwrap(k,v))}
     catch{toast('This browser blocked local storage, so nothing can be saved.')}}
   loaded=true;view()}
 const byYear=()=>[...games].sort((a,b)=>a.year-b.year);
@@ -230,13 +251,14 @@ const S={page:'games',id:null,q:'',sort:'old',aq:'',asort:'name'};
 function go(page,id=null,push=true){S.page=page;S.id=id;if(push)history.pushState({page,id},'');view();$('main').scrollTop=0}
 addEventListener('popstate',e=>{const h=e.state||{page:'games'};S.page=h.page;S.id=h.id;view()});
 history.replaceState({page:'games',id:null},'');
-for(const[b,p]of[['t-games','games'],['t-ath','athletes'],['t-tl','timeline'],['t-play','play']])$(b).onclick=()=>{if(p==='play')PV='hub';go(p)};
+for(const[b,p]of[['t-games','games'],['t-ath','athletes'],['t-rec','records'],['t-tl','timeline'],['t-play','play']])$(b).onclick=()=>{if(p==='play')PV='hub';go(p)};
 function view(){
-  for(const[b,p]of[['t-games','games'],['t-ath','athletes'],['t-tl','timeline'],['t-play','play']])$(b).setAttribute('aria-current',S.page===p);
+  for(const[b,p]of[['t-games','games'],['t-ath','athletes'],['t-rec','records'],['t-tl','timeline'],['t-play','play']])$(b).setAttribute('aria-current',S.page===p);
   const v=$('view');
   if(!loaded)return put(v,el('p',{className:'count',textContent:'Loading…'}));
   if(S.page==='games')return S.id?gEntry(v,games.find(g=>g.id===S.id)):gList(v);
   if(S.page==='athletes')return S.id?aEntry(v,athletes.find(a=>a.id===S.id)):aList(v);
+  if(S.page==='records')return recPage(v);
   if(S.page==='timeline')return tlPage(v);
   if(S.page==='play')return playView(v)}
 const emptyLib=what=>el('div',{className:'empty'},el('p',{textContent:RO?`No ${what} have been added to this library yet.`:`No ${what} yet. Import olympics_library.json with Import backup to add every Summer Games from 1896, with highlights and famous athletes, or add your own.`}),
@@ -266,6 +288,7 @@ function gEntry(v,g){
     g.status?null:el('div',{className:'stats'},...[['Nations',fmt(g.nations)],['Athletes',fmt(g.athletes)],['Events',fmt(g.events)],['Top of the medal table',g.top||'—']].map(([k,x])=>el('div',{className:'stat'},el('small',{textContent:k}),el('b',{textContent:x})))),
     sec('Highlights',g.highlights.length?el('ol',{className:'hl'},...g.highlights.map(h=>el('li',{textContent:h}))):null),
     sec('Key athletes',stars),
+    sec('World records still standing from these Games',recList(records.filter(r=>r.olympic===g.year),{olympicTag:false})),
     sec('Trivia and fun facts',g.trivia.length?el('ul',{className:'facts'},...g.trivia.map(t=>el('li',{textContent:t}))):null),
     sec('Pictures',g.figures.length?el('div',{className:'figs'},...g.figures.map(f=>{const im=pic(f.id,f.cap);im.onclick=()=>zoom(f.id,f.cap);return el('figure',{},im,f.cap?el('figcaption',{textContent:f.cap}):null)})):null),
     el('div',{className:'pn'},pv?btn('← '+pv.year+' '+pv.city,()=>go('games',pv.id)):el('span'),nx?btn(nx.year+' '+nx.city+' →',()=>go('games',nx.id)):el('span')));
@@ -295,6 +318,7 @@ function aEntry(v,a){
       el('div',{className:'mtiles'},...[['g','Gold',a.gold],['s','Silver',a.silver],['z','Bronze',a.bronze]].map(([c,t,n])=>el('div',{className:c},el('b',{textContent:n}),el('small',{textContent:t})))),
       el('div',{className:'row ed'},btn('Edit',()=>aEdit(a)),btn('Delete',()=>aDel(a),'b bad')))),
     a.known?el('section',{className:'sec'},el('h3',{textContent:'Known for'}),el('p',{style:'margin:0;max-width:70ch;font-size:18px',textContent:a.known})):null,
+    (()=>{const rs=records.filter(r=>r.athlete.split(/,\s*/).some(n=>norm(n).trim()===norm(a.name).trim()));return rs.length?el('section',{className:'sec'},el('h3',{textContent:'World records held'}),recList(rs,{who:false})):null})(),
     el('section',{className:'sec'},el('h3',{textContent:'Olympic Games'}),gs.length||a.games.length?el('div',{className:'chips'},...[...new Set([...a.games,...gs.map(g=>g.year)])].sort().map(y=>{const g=games.find(x=>x.year===y&&!x.status)||games.find(x=>x.year===y);return g?btn(`${y} ${g.city}`,()=>go('games',g.id),'chip'):el('span',{className:'chip',textContent:y})})):el('p',{style:'margin:0',textContent:'No Games entered yet.'})));
   v.style.setProperty('--c',`var(--${COLS[[...a.name].reduce((s,ch)=>s+ch.charCodeAt(0),0)%5]})`)}
 async function aDel(a){if(!await ask(`Delete ${a.name}? This cannot be undone.`,'Delete'))return;
@@ -366,24 +390,78 @@ const toData=id=>new Promise(y=>{const u=urls.get(id);if(!u)return y(null);if(u.
 $('exp').onclick=async()=>{toast('Preparing backup…');
   const G=[];for(const g of byYear()){const figures=[];for(const f of g.figures)figures.push({...f,data:await toData(f.id)});G.push({id:g.id,...gbody(g),figures})}
   const A=[];for(const a of[...athletes].sort((x,y)=>coll.compare(x.name,y.name))){const o={id:a.id,...abody(a)};if(a.photo)o.photoData=await toData(a.photo);A.push(o)}
-  const blob=new Blob([JSON.stringify({app:'summer-olympics-library',version:1,exported:new Date().toISOString(),games:G,athletes:A},null,1)],{type:'application/json'});
+  const Rr=[...records].sort((x,y)=>coll.compare(x.sport,y.sport)||coll.compare(x.gender,y.gender)||coll.compare(x.event,y.event)).map(r=>({id:r.id,...rbody(r)}));
+  const blob=new Blob([JSON.stringify({app:'summer-olympics-library',version:1,exported:new Date().toISOString(),games:G,athletes:A,records:Rr},null,1)],{type:'application/json'});
   const d=new Date(),n=`olympics-backup-${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}.json`;
   const a=el('a',{href:URL.createObjectURL(blob),download:n});document.body.append(a);a.click();a.remove();toast('Backup saved as '+n)};
 $('imp').onclick=()=>$('file').click();
 const fromData=async x=>{try{const b=await(await fetch(x)).blob();return await db.img(b)}catch{return''}};
 $('file').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;let j;
-  try{j=JSON.parse(await f.text());if(!j||typeof j!=='object'||!(Array.isArray(j.games)||Array.isArray(j.athletes)))throw 0}catch{return toast('This file is not an Olympics library backup.')}
-  const G=(j.games||[]).filter(x=>x&&int(x.year)),A=(j.athletes||[]).filter(x=>x&&str(x.name));
-  const d=$('idlg');$('iwhat').textContent=`The file has ${G.length} Games and ${A.length} athletes.`;d.returnValue='';d.showModal();
+  try{j=JSON.parse(await f.text());if(!j||typeof j!=='object'||!(Array.isArray(j.games)||Array.isArray(j.athletes)||Array.isArray(j.records)))throw 0}catch{return toast('This file is not an Olympics library backup.')}
+  const G=(j.games||[]).filter(x=>x&&int(x.year)),A=(j.athletes||[]).filter(x=>x&&str(x.name)),Rr=(j.records||[]).filter(x=>x&&str(x.event));
+  const d=$('idlg');$('iwhat').textContent=`The file has ${G.length} Games, ${A.length} athletes and ${Rr.length} world records.`;d.returnValue='';d.showModal();
   const mode=await new Promise(y=>{d.onclose=()=>y(d.returnValue)});if(mode!=='add'&&mode!=='all')return;
-  if(mode==='all'){for(const g of games)await db.del('games',g.id);for(const a of athletes)await db.del('athletes',a.id);const old=[...games.flatMap(g=>g.figures.map(f=>f.id)),...athletes.map(a=>a.photo)];games=[];athletes=[];await db.unimg(old)}
+  if(mode==='all'){for(const g of games)await db.del('games',g.id);for(const a of athletes)await db.del('athletes',a.id);for(const r of records)await db.del('records',r.id);records=[];const old=[...games.flatMap(g=>g.figures.map(f=>f.id)),...athletes.map(a=>a.photo)];games=[];athletes=[];await db.unimg(old)}
   for(const x of G){const id=/^[\w-]{1,80}$/.test(x.id||'')?x.id:'g-'+int(x.year);const figures=[];for(const fg of Array.isArray(x.figures)?x.figures:[])if(fg?.data){const i=await fromData(fg.data);if(i)figures.push({id:i,cap:str(fg.cap)})}
     const b=gbody(gwrap(id,{...x,figures}));const old=games.find(g=>g.id===id);await db.put('games',id,b);games=games.filter(g=>g.id!==id);games.push(gwrap(id,b));if(old)await db.unimg(old.figures.map(f=>f.id))}
   for(const x of A){const id=/^[\w-]{1,80}$/.test(x.id||'')?x.id:'a-'+slug(x.name);let photo='';if(x.photoData)photo=await fromData(x.photoData);
     const b=abody(awrap(id,{...x,photo}));const old=athletes.find(a=>a.id===id);await db.put('athletes',id,b);athletes=athletes.filter(a=>a.id!==id);athletes.push(awrap(id,b));if(old&&old.photo)await db.unimg([old.photo])}
-  toast(`Imported ${G.length} Games and ${A.length} athletes`);view()};
+  for(const x of Rr){const id=/^[\w-]{1,80}$/.test(x.id||'')?x.id:'r-'+slug(x.sport+' '+x.gender+' '+x.event);const b=rbody(rwrap(id,x));await db.put('records',id,b);records=records.filter(r=>r.id!==id);records.push(rwrap(id,b))}
+  toast(`Imported ${[G.length&&G.length+' Games',A.length&&A.length+' athletes',Rr.length&&Rr.length+' world records'].filter(Boolean).join(', ')}`);view()};
 $('ok-add').onclick=()=>$('idlg').close('add');$('ok-all').onclick=()=>$('idlg').close('all');$('ok-no').onclick=()=>$('idlg').close('');
 if(RO){document.body.classList.add('ro');$('sub').textContent=''}
+/* ---------- World records ---------- */
+let RQ={q:'',sport:'',gender:'',oly:false};
+const olyGames=y=>games.find(g=>g.year===y&&!g.status);
+/* the Olympic indicator: the five colours, and the Games it was set at */
+function olyTag(r){const g=olyGames(r.olympic),t=el(g?'button':'span',{type:g?'button':null,className:'oly',title:'Set at the Olympic Games',onclick:g?()=>go('games',g.id):null},el('span',{className:'dots','aria-hidden':'true'},el('i'),el('i'),el('i'),el('i'),el('i')),`Olympics ${r.olympic}`+(g?` ${g.city}`:''));return t}
+function recList(rs,o={}){if(!rs.length)return null;const who=o.who!==false;
+  return el('div',{className:'recs'},...rs.map(r=>{const names=r.athlete.split(/,\s*/).filter(Boolean);
+    const row=el('div',{className:'rec'+(r.olympic?' is-oly':'')},
+      el('div',{className:'re'},el('b',{textContent:r.event}),o.sport?null:el('small',{textContent:`${r.sport} · ${r.gender}`})),
+      el('div',{className:'rm',textContent:r.mark}),
+      el('div',{className:'ra'},who?el('span',{className:'rn'},...names.flatMap((n,i)=>{const a=athBy(n);return[i?', ':null,a?btn(n,()=>go('athletes',a.id),'lnk'):n]})):null,el('small',{textContent:[r.country,r.place].filter(Boolean).join(' · ')}),r.notes?el('small',{className:'rnote',textContent:r.notes}):null),
+      el('div',{className:'ry'},el('b',{textContent:r.year||'—',title:r.date}),r.olympic&&o.olympicTag!==false?olyTag(r):null),
+      RO||!o.edit?null:btn('Edit',()=>rEdit(r),'b sm ed'));return row}))}
+function recPage(v){
+  const sports=[...new Set(records.map(r=>r.sport))].sort(coll.compare);
+  const q=el('input',{type:'search',value:RQ.q,placeholder:'Search events, athletes, countries…',oninput:e=>{RQ.q=e.target.value;draw()}});q.setAttribute('aria-label','Search records');
+  const sp=el('select',{onchange:e=>{RQ.sport=e.target.value;draw()}},new Option('All sports',''),...sports.map(x=>new Option(x,x)));sp.value=RQ.sport;sp.setAttribute('aria-label','Sport');
+  const gd=el('div',{className:'seg',role:'group','aria-label':'Category'},...['','Men','Women','Mixed'].map(x=>{const b=btn(x||'All',()=>{RQ.gender=x;draw()},'b sm');b.dataset.g=x;return b}));
+  const ol=el('input',{type:'checkbox',checked:RQ.oly,onchange:e=>{RQ.oly=e.target.checked;draw()}});
+  const cnt=el('p',{className:'count'}),list=el('div');
+  const draw=()=>{for(const b of gd.children)b.setAttribute('aria-pressed',b.dataset.g===RQ.gender);
+    const w=norm(RQ.q).split(/\s+/).filter(Boolean),a=records.filter(r=>(!RQ.sport||r.sport===RQ.sport)&&(!RQ.gender||r.gender===RQ.gender)&&(!RQ.oly||r.olympic)&&w.every(x=>r._s.includes(x)));
+    const n=records.filter(r=>r.olympic).length;
+    cnt.textContent=records.length?(a.length===records.length?`${records.length} world records · ${n} set at the Olympic Games`:`Showing ${a.length} of ${records.length} world records · ${n} of them set at the Olympic Games`):'';
+    if(!records.length)return list.replaceChildren(el('div',{className:'empty'},el('p',{textContent:RO?'No world records have been added to this library yet.':'No world records yet. Import olympics_records.json with Import backup, or add records yourself.'}),RO?null:el('div',{className:'row'},btn('Import backup',()=>$('file').click(),'b go'))));
+    if(!a.length)return list.replaceChildren(el('p',{className:'count',textContent:'Nothing matches.'}));
+    const out=[];for(const s of[...new Set(a.map(r=>r.sport))].sort(coll.compare))for(const gn of['Men','Women','Mixed']){const rs=a.filter(r=>r.sport===s&&r.gender===gn);if(!rs.length)continue;
+      out.push(el('section',{className:'sec'},el('h3',{textContent:`${s} · ${gn}`}),recList(rs,{sport:true,edit:true})))}
+    list.replaceChildren(...out)};
+  put(v,el('div',{className:'head'},el('h2',{textContent:'World records'}),el('div',{className:'row ed'},btn('Add record',()=>rEdit(null),'b go'))),
+    el('p',{style:'margin:-6px 0 14px;color:var(--soft);max-width:70ch',textContent:'Current world records in Olympic events, with the year they were set. Records set at the Olympic Games are marked in the five Olympic colours.'}),
+    el('div',{className:'tools rtools'},q,sp),el('div',{className:'row',style:'margin:0 0 12px'},gd,el('label',{className:'chk'},ol,'Only records set at the Olympics')),cnt,list);draw()}
+function rEdit(r){
+  const d=r?{...rbody(r),olympic:r.olympic?'1':''}:{sport:RQ.sport||'Athletics',event:'',gender:RQ.gender||'Men',mark:'',athlete:'',country:'',date:'',year:'',place:'',olympic:'',notes:''};
+  if(r)d.olympic=r.olympic?'1':'';E={kind:'r',id:r?.id||null,d,was:JSON.stringify(d),up:[]};
+  const dl=el('datalist',{id:'sports'},...[...new Set(['Athletics','Swimming',...records.map(x=>x.sport)])].map(x=>el('option',{value:x})));
+  const oc=el('input',{type:'checkbox',id:'f-oly',checked:!!d.olympic,onchange:e=>{d.olympic=e.target.checked?'1':''}});
+  ed.replaceChildren(el('h2',{textContent:r?`Edit ${r.gender.toLowerCase()}'s ${r.event}`:'New world record'}),el('form',{className:'form',onsubmit:rSave},
+    field('sport','Sport',{attrs:{list:'sports'}}),dl,field('gender','Category',{sel:[['Men','Men'],['Women','Women'],['Mixed','Mixed']]}),
+    field('event','Event',{hint:'For example 100 m, or 4 × 100 m medley relay'}),field('mark','Record',{hint:'For example 9.58, 2:54.29 or 6.31 m'}),
+    field('athlete','Athlete or team members',{wide:1,hint:'Separate relay team members with commas. Names in your library become links.'}),
+    field('country','Country'),field('place','Place',{hint:'City, country'}),field('date','Date',{hint:'For example 16 Aug 2009'}),field('year','Year',{attrs:{inputMode:'numeric',maxLength:4}}),
+    el('label',{className:'w chk'},oc,'Set at the Olympic Games (that year’s Games)'),field('notes','Notes',{area:1,wide:1}),
+    el('div',{className:'row w'},r?btn('Delete',rDel,'b bad'):null,el('span',{style:'flex:1'}),btn('Cancel',stop),el('button',{className:'b go',id:'f-ok',textContent:'Save'}))));
+  ed.showModal();$('f-event').focus()}
+async function rSave(e){e.preventDefault();const C=E,d=C.d;
+  if(!str(d.event)){$('f-event').focus();return toast('Name the event.')}if(!str(d.mark)){$('f-mark').focus();return toast('Write the record mark.')}
+  const y=int(d.year)||int((str(d.date).match(/\d{4}/)||[])[0]);if(!y){$('f-year').focus();return toast('Write the year the record was set.')}
+  const id=C.id||'r-'+slug(`${d.sport} ${d.gender} ${d.event}`)+(records.some(x=>x.id==='r-'+slug(`${d.sport} ${d.gender} ${d.event}`))?'-'+uid().slice(0,4):'');
+  const og=games.find(g=>g.year===y&&!g.status)||games.find(g=>g.year===y-1&&g.dates.includes(String(y)));
+  const b=rbody(rwrap(id,{...d,year:y,olympic:d.olympic?(og?.year||y):null}));await db.put('records',id,b);records=records.filter(x=>x.id!==id);records.push(rwrap(id,b));E=null;ed.close();toast('Saved');view()}
+async function rDel(){const C=E;if(!await ask('Delete this world record? This cannot be undone.','Delete'))return;await db.del('records',C.id);records=records.filter(x=>x.id!==C.id);E=null;ed.close();toast('Record deleted');view()}
 /* ---------- Play: four games and a daily challenge ---------- */
 let R=Math.random,P=null,PV='hub';
 const seed=t=>{let h=1779033703^t.length;for(let i=0;i<t.length;i++){h=Math.imul(h^t.charCodeAt(i),3432918353);h=h<<13|h>>>19}
@@ -395,11 +473,12 @@ const dayname=t=>new Date(t+'T12:00').toLocaleDateString('en-GB',{day:'numeric',
 const clock=ms=>{const s=Math.round(ms/1000);return`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`};
 const daily=()=>{try{return JSON.parse(localStorage.getItem('oly-daily'))||{}}catch{return{}}};
 const dsave=(day,k,r)=>{const d=daily();d[day]=d[day]||{};if(d[day][k])return false;d[day][k]=r;try{localStorage.setItem('oly-daily',JSON.stringify(d))}catch{}return true};
-const NAMES={mg:'Match the Games',hl:'Higher or lower',tl:'Timeline',who:'Who am I?'};
-const DAY={mg:4,hl:8,tl:6,who:3},FREE={hl:10,tl:6,who:5};
+const NAMES={mg:'Match the Games',hl:'Higher or lower',tl:'Timeline',who:'Who am I?',rq:'Record breakers'};
+const ROUNDS=['mg','hl','tl','who','rq'];
+const DAY={mg:4,hl:8,tl:6,who:3,rq:6},FREE={hl:10,tl:6,who:5,rq:10};
 let MS={k:4,kinds:['city','star','hl'],hard:false};try{const z=JSON.parse(localStorage.getItem('oly-match'));if(z&&z.k>=2&&z.k<=8&&Array.isArray(z.kinds)&&z.kinds.length)MS={k:z.k,kinds:z.kinds.filter(x=>['city','star','hl'].includes(x)),hard:!!z.hard}}catch{}
 const ready=k=>{const H=held().filter(g=>g.highlights.length);
-  return k==='mg'?H.length>=2:k==='tl'?H.length>=3:k==='hl'?held().filter(g=>g.nations).length>=2:k==='who'?athletes.filter(a=>a.sport&&a.country).length>=4:false};
+  return k==='mg'?H.length>=2:k==='tl'?H.length>=3:k==='hl'?held().filter(g=>g.nations).length>=2:k==='who'?athletes.filter(a=>a.sport&&a.country).length>=4:k==='rq'?records.length>=4:false};
 function withSeed(day,k,f){const o=R;if(day)R=seed(`oly-${k}-${day}`);try{return f()}finally{R=o}}
 
 /* ----- making rounds ----- */
@@ -423,6 +502,17 @@ function make(k,day,cfg){return withSeed(day,k,()=>{
   if(k==='tl'){const n=day?DAY.tl:FREE.tl,gs=shuf(held().filter(g=>g.highlights.length)).slice(0,n),ev=gs.map(g=>({y:g.year,city:g.city,x:pick(g.highlights)}));
     let order=shuf(ev);if(order.every((e,i)=>!i||order[i-1].y<e.y))order.reverse();
     return{k,day,ev,order,done:false,start:Date.now(),size:ev.length}}
+  if(k==='rq'){const n=day?DAY.rq:FREE.rq,rs=shuf(records).slice(0,n),qs=[];let last='';
+    for(const r of rs){const m=markParse(r.mark),types=['mark','who','year','oly'].filter(t=>t!==last&&(t!=='mark'||m)&&(t!=='who'||r.athlete));const t=pick(types);last=t;
+      const evn=/^[A-Z][a-z]/.test(r.event)?r.event[0].toLowerCase()+r.event.slice(1):r.event,ev=`${r.gender==='Mixed'?'mixed':r.gender.toLowerCase()+'’s'} ${evn} (${r.sport.toLowerCase()})`,team=x=>x.includes(',');
+      if(t==='mark'){const o=new Set([r.mark]);for(let i=0;i<60&&o.size<4;i++){const f=pick([.94,.96,.97,.98,.985,1.015,1.02,1.03,1.04,1.06]);o.add(m.f(m.v*f))}
+        qs.push({r,t,q:`What is the world record in the ${ev}?`,opts:shuf([...o]),right:r.mark})}
+      if(t==='who'){const pool=[...new Set(records.filter(x=>x!==r&&x.athlete&&x.athlete!==r.athlete&&team(x.athlete)===team(r.athlete)).sort((a,b)=>(b.sport===r.sport)-(a.sport===r.sport)||(b.gender===r.gender)-(a.gender===r.gender)).slice(0,12).map(x=>x.athlete))];
+        qs.push({r,t,q:`Who holds the world record in the ${ev}, ${r.mark}?`,opts:shuf([r.athlete,...shuf(pool).slice(0,3)]),right:r.athlete})}
+      if(t==='year'){const o=new Set([r.year]),now=new Date().getFullYear();for(let i=0;i<60&&o.size<4;i++){const y=r.year+pick([-1,1])*Math.ceil(R()*14);if(y>1890&&y<=now)o.add(y)}
+        qs.push({r,t,q:`In which year was the ${ev} world record of ${r.mark} set?`,opts:shuf([...o]).map(String),right:String(r.year)})}
+      if(t==='oly')qs.push({r,t,q:`Was the ${ev} world record of ${r.mark} set at the Olympic Games?`,opts:['Yes','No'],right:r.olympic?'Yes':'No'})}
+    return{k,day,qs,i:0,done:false,start:Date.now(),size:qs.length}}
   if(k==='who'){const n=day?DAY.who:FREE.who,A=athletes.filter(a=>a.sport&&a.country),ts=shuf(A).slice(0,n);
     const qs=ts.map(a=>{const opts=shuf([a,...shuf(A.filter(b=>b!==a)).slice(0,3)]);
       const mask=t=>a.name.split(/\s+/).filter(w=>w.length>2).reduce((s,w)=>s.replace(new RegExp(w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi'),'…'),t);
@@ -433,13 +523,13 @@ function make(k,day,cfg){return withSeed(day,k,()=>{
 /* ----- hub ----- */
 function playView(v){
   if(PV==='mgset')return mgSet(v);
-  if(P&&PV===P.k)return({mg:mgView,hl:hlView,tl:tlView,who:whoView})[P.k](v);
-  PV='hub';const day=today(),r=daily()[day]||{},ks=['mg','hl','tl','who'],left=ks.filter(k=>!r[k]&&ready(k));
-  const tile=(k,t,d,f)=>{const b=el('button',{type:'button',className:'pt',onclick:f},el('b',{textContent:t}),el('span',{textContent:d}));b.style.setProperty('--c',`var(--${({mg:'blue',hl:'red',tl:'green',who:'black'})[k]})`);return b};
+  if(P&&PV===P.k)return({mg:mgView,hl:hlView,tl:tlView,who:whoView,rq:rqView})[P.k](v);
+  PV='hub';const day=today(),r=daily()[day]||{},ks=ROUNDS,left=ks.filter(k=>!r[k]&&ready(k));
+  const tile=(k,t,d,f)=>{const b=el('button',{type:'button',className:'pt',onclick:f},el('b',{textContent:t}),el('span',{textContent:d}));b.style.setProperty('--c',`var(--${({mg:'blue',hl:'red',tl:'green',who:'black',rq:'yellow'})[k]})`);return b};
   put(v,el('div',{className:'head'},el('h2',{textContent:'Play'})),
     P&&!P.done?el('div',{className:'say yes'},`You have a ${NAMES[P.k]} round in progress. `,btn('Continue it',()=>{PV=P.k;view()},'b go')):null,
     el('section',{className:'daily'},el('h3',{textContent:'Daily challenge · '+dayname(day)}),
-      el('p',{textContent:'Four short rounds, the same for everyone today. Your first try counts, so you can compare results with friends.'}),
+      el('p',{textContent:'Five short rounds, the same for everyone today. Your first try counts, so you can compare results with friends.'}),
       el('ul',{className:'dl'},...ks.map(k=>el('li',{},el('span',{textContent:NAMES[k]}),r[k]?el('b',{textContent:`${r[k].s}/${r[k].n}`}):el('small',{style:'color:var(--soft)',textContent:ready(k)?'not played':'needs entries'}),
         ready(k)?btn(r[k]?'Again':'Play',()=>start(k,day),r[k]?'b sm':'b sm go'):el('span')))),
       el('div',{className:'row'},left.length?btn(ks.some(k=>r[k])?'Continue':'Start the rounds',()=>next(day),'b go'):null,ks.some(k=>r[k])?btn('Copy result',()=>share(day)):null)),
@@ -447,9 +537,10 @@ function playView(v){
       tile('mg','Match the Games','Put host cities, athletes and highlights into the right Games.',()=>{PV='mgset';view()}),
       tile('hl','Higher or lower','More nations? More athletes? More medals? Guess which is bigger.',()=>start('hl',null)),
       tile('tl','Timeline','Put Olympic moments in order, from Athens 1896 to today.',()=>start('tl',null)),
-      tile('who','Who am I?','Guess the athlete from clues. The fewer clues you need, the more points.',()=>start('who',null))))}
+      tile('who','Who am I?','Guess the athlete from clues. The fewer clues you need, the more points.',()=>start('who',null)),
+      tile('rq','Record breakers','Guess the world record mark, the record holder, the year it was set, and whether it fell at the Olympics.',()=>start('rq',null))))}
 function start(k,day,cfg){if(!ready(k))return toast('Add more Games or athletes first.');P=make(k,day,cfg||MS);if(day)P.retry=!!(daily()[day]||{})[k];PV=k;view();$('main').scrollTop=0}
-const next=day=>{const r=daily()[day]||{},k=['mg','hl','tl','who'].find(k=>!r[k]&&ready(k));if(k)start(k,day);else{PV='hub';P=null;view()}};
+const next=day=>{const r=daily()[day]||{},k=ROUNDS.find(k=>!r[k]&&ready(k));if(k)start(k,day);else{PV='hub';P=null;view()}};
 function phead(t,extra=[]){return[el('div',{className:'head'},el('h2',{textContent:t}),el('div',{className:'row'},...extra,btn(P.day?'Back':'Back to Play',async()=>{if(!P.done&&P.day&&!await ask('Leave this round? Your next try still counts as your first.','Leave'))return;if(!P.done)P=null;PV='hub';view()}))),
   P.day?el('p',{className:'count',textContent:'Daily challenge · '+dayname(P.day)+(P.retry?' · practice':'')}):null]}
 function finish(score,marks){P.done=true;P.time=Date.now()-P.start;P.score=score;P.marks=marks;if(P.day)P.counted=dsave(P.day,P.k,{s:score,n:P.size,t:P.time,g:marks})}
@@ -457,9 +548,9 @@ function result(){const pct=P.size?Math.round(100*P.score/P.size):0;
   return el('div',{className:'res',role:'status'},el('span',{className:'big',textContent:`${P.score}/${P.size}`}),el('div',{},el('p',{style:'font-weight:700;font-size:19px',textContent:pct===100?'Perfect!':pct>=70?'Great job.':pct>=40?'Not bad.':'Have another go.'}),
     el('p',{textContent:`${pct}% in ${clock(P.time)}.`}),P.day?el('p',{style:'color:var(--soft)',textContent:P.counted?'Saved to today’s challenge.':'Practice round. Your first result today stays saved.'}):null,
     el('div',{className:'row',style:'margin-top:8px'},P.day?btn('Next round',()=>next(P.day),'b go'):btn('Play again',()=>start(P.k,null,P.cfg),'b go'),P.day?btn('Copy result',()=>share(P.day)):null)))}
-async function share(day){const r=daily()[day]||{},ks=['mg','hl','tl','who'].filter(k=>r[k]);if(!ks.length)return;
+async function share(day){const r=daily()[day]||{},ks=ROUNDS.filter(k=>r[k]);if(!ks.length)return;
   const s=ks.reduce((a,k)=>a+r[k].s,0),n=ks.reduce((a,k)=>a+r[k].n,0),t=ks.reduce((a,k)=>a+r[k].t,0);
-  const txt=`Summer Olympics daily · ${dayname(day)}\n`+['mg','hl','tl','who'].map(k=>r[k]?`${NAMES[k]}: ${r[k].s}/${r[k].n} ${r[k].g}`:`${NAMES[k]}: not played`).join('\n')+`\nTotal ${s}/${n} in ${clock(t)}`;
+  const txt=`Summer Olympics daily · ${dayname(day)}\n`+ROUNDS.map(k=>r[k]?`${NAMES[k]}: ${r[k].s}/${r[k].n} ${r[k].g}`:`${NAMES[k]}: not played`).join('\n')+`\nTotal ${s}/${n} in ${clock(t)}`;
   try{await navigator.clipboard.writeText(txt);toast('Result copied. Paste it to your friends.')}catch{const d=$('dlg');$('dlgt').replaceChildren(el('b',{textContent:'Copy your result'}),el('textarea',{value:txt,readOnly:true,rows:7,style:'display:block;width:100%;margin-top:10px;font:15px/1.4 ui-monospace,monospace;padding:8px'}));$('dyes').textContent='Done';d.showModal()}}
 
 /* ----- Match the Games ----- */
@@ -539,6 +630,26 @@ function whoView(v){
     el('div',{className:'opts'},...q.opts.map(n=>{const b=el('button',{type:'button',textContent:n,onclick:()=>choose(n),disabled:done});if(done){if(n===q.a.name)b.className='yes';else if(n===q.ans)b.className='no'}return b})),
     done?el('div',{className:'say '+(q.pts?'yes':'no'),role:'status'},el('b',{textContent:q.pts?`Right! ${q.pts} ${q.pts===1?'point':'points'}. `:'Not quite. '}),`It was ${q.a.name}. `,p?btn('Open athlete',()=>go('athletes',p.id),'b sm'):null):null,
     done?el('div',{className:'row'},btn(P.i+1>=P.qs.length?'See results':'Next athlete',nxt,'b go')):null)}
+
+/* ----- Record breakers ----- */
+/* read a mark like 9.58, 1:40.91, 1:59:30, 6.31 m or 9126 points, and write a changed value back in the same style */
+function markParse(m){m=str(m);let x;
+  const dec=t=>(t.split('.')[1]||'').length,pad=(n,d)=>{const t=n.toFixed(d);return(n<10?'0':'')+t};
+  if(x=m.match(/^(\d+):(\d{2}):(\d{2}(?:\.\d+)?)$/)){const d=dec(x[3]),v=+x[1]*3600+ +x[2]*60+ +x[3];return{v,f:t=>{t=+t.toFixed(d);const h=Math.floor(t/3600),mi=Math.floor(t%3600/60);return`${h}:${String(mi).padStart(2,'0')}:${pad(t%60,d)}`}}}
+  if(x=m.match(/^(\d+):(\d{2}(?:\.\d+)?)$/)){const d=dec(x[2]),v=+x[1]*60+ +x[2];return{v,f:t=>{t=+t.toFixed(d);return`${Math.floor(t/60)}:${pad(t%60,d)}`}}}
+  if(x=m.match(/^(\d+(?:\.\d+)?)(\s*[^\d].*)?$/)){const d=dec(x[1]),suf=x[2]||'';return{v:+x[1],f:t=>t.toFixed(d)+suf}}
+  return null}
+function rqView(v){
+  if(P.done)return put(v,...phead('Record breakers'),result(),el('ul',{className:'facts'},...P.qs.map(q=>el('li',{},`${q.ok?'✓':'✗'} ${q.r.gender==='Mixed'?'Mixed':q.r.gender+'’s'} ${q.r.event}: ${q.r.mark}, ${q.r.athlete}, ${q.r.year}${q.r.olympic?' (Olympics)':''}`))));
+  const q=P.qs[P.i],done=q.ans!=null;
+  const nxt=()=>{P.i++;if(P.i>=P.qs.length)finish(P.qs.filter(x=>x.ok).length,P.qs.map(x=>x.ok?'🟩':'⬜').join(''));view();$('main').scrollTop=0};
+  const r=q.r,g=r.olympic&&olyGames(r.olympic);
+  put(v,...phead('Record breakers'),el('div',{className:'bar'},el('span',{textContent:`${P.i+1} of ${P.qs.length}`}),el('span',{textContent:`${P.qs.filter(x=>x.ok).length} right`})),el('div',{className:'prog'},el('div',{style:`width:${100*P.i/P.qs.length}%`})),
+    el('div',{className:'pc',style:'--c:var(--yellow);min-height:0'},el('small',{textContent:`${r.sport} · ${r.gender}`}),el('b',{style:'font-size:22px',textContent:q.q})),
+    el('div',{className:'opts'+(q.t==='oly'?' two-opt':'')},...q.opts.map(o=>{const b=el('button',{type:'button',textContent:o,disabled:done,onclick:()=>{q.ans=o;q.ok=o===q.right;view()}});if(done){if(o===q.right)b.className='yes';else if(o===q.ans)b.className='no'}return b})),
+    done?el('div',{className:'say '+(q.ok?'yes':'no'),role:'status'},el('b',{textContent:q.ok?'Right! ':'Not quite. '}),`${r.athlete} (${r.country}) set ${r.mark} in ${r.year}${r.place?', in '+r.place:''}.`,r.olympic?el('span',{},' ',olyTag(r)):' Not at the Olympics.',r.notes?el('div',{style:'margin-top:6px;font-size:15px',textContent:r.notes}):null):null,
+    done?el('div',{className:'row'},btn(P.i+1>=P.qs.length?'See results':'Next',nxt,'b go')):null);
+  v.querySelector(done?'.row .b.go':'.opts button')?.focus({preventScroll:true})}
 
 load();
 </script>
