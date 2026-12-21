@@ -1,6 +1,7 @@
 {
  "app": "summer-olympics-library",
  "version": 1,
+ "exported": "2026-12-21T12:25:16.206Z",
  "games": [
   {
    "id": "g-1896",
@@ -1051,527 +1052,6 @@
  ],
  "athletes": [
   {
-   "id": "a-spyridon-louis",
-   "name": "Spyridon Louis",
-   "country": "Greece",
-   "sport": "Athletics",
-   "born": "1873",
-   "died": "1940",
-   "games": [
-    1896
-   ],
-   "gold": 1,
-   "silver": 0,
-   "bronze": 0,
-   "known": "Won the first modern Olympic marathon and became a Greek national hero.",
-   "photo": ""
-  },
-  {
-   "id": "a-james-connolly",
-   "name": "James Connolly",
-   "country": "United States",
-   "sport": "Athletics",
-   "born": "1868",
-   "died": "1957",
-   "games": [
-    1896,
-    1900
-   ],
-   "gold": 1,
-   "silver": 2,
-   "bronze": 1,
-   "known": "First champion of the modern Olympics, in the triple jump of 1896.",
-   "photo": ""
-  },
-  {
-   "id": "a-carl-schuhmann",
-   "name": "Carl Schuhmann",
-   "country": "Germany",
-   "sport": "Gymnastics, wrestling",
-   "born": "1869",
-   "died": "1946",
-   "games": [
-    1896
-   ],
-   "gold": 4,
-   "silver": 0,
-   "bronze": 0,
-   "known": "Won four titles in 1896 in two different sports.",
-   "photo": ""
-  },
-  {
-   "id": "a-alfred-hajos",
-   "name": "Alfréd Hajós",
-   "country": "Hungary",
-   "sport": "Swimming",
-   "born": "1878",
-   "died": "1955",
-   "games": [
-    1896
-   ],
-   "gold": 2,
-   "silver": 0,
-   "bronze": 0,
-   "known": "Hungary's first Olympic champion; later an architect who won an art competition medal.",
-   "photo": ""
-  },
-  {
-   "id": "a-charlotte-cooper",
-   "name": "Charlotte Cooper",
-   "country": "Great Britain",
-   "sport": "Tennis",
-   "born": "1870",
-   "died": "1966",
-   "games": [
-    1900
-   ],
-   "gold": 2,
-   "silver": 0,
-   "bronze": 0,
-   "known": "First individual female Olympic champion.",
-   "photo": ""
-  },
-  {
-   "id": "a-ray-ewry",
-   "name": "Ray Ewry",
-   "country": "United States",
-   "sport": "Athletics",
-   "born": "1873",
-   "died": "1937",
-   "games": [
-    1900,
-    1904,
-    1908
-   ],
-   "gold": 8,
-   "silver": 0,
-   "bronze": 0,
-   "known": "King of the standing jumps, despite having had polio as a child.",
-   "photo": ""
-  },
-  {
-   "id": "a-alvin-kraenzlein",
-   "name": "Alvin Kraenzlein",
-   "country": "United States",
-   "sport": "Athletics",
-   "born": "1876",
-   "died": "1928",
-   "games": [
-    1900
-   ],
-   "gold": 4,
-   "silver": 0,
-   "bronze": 0,
-   "known": "Won four individual track and field titles at one Games.",
-   "photo": ""
-  },
-  {
-   "id": "a-george-eyser",
-   "name": "George Eyser",
-   "country": "United States",
-   "sport": "Gymnastics",
-   "born": "1870",
-   "died": "1919",
-   "games": [
-    1904
-   ],
-   "gold": 3,
-   "silver": 2,
-   "bronze": 1,
-   "known": "Won six gymnastics medals with a wooden leg.",
-   "photo": ""
-  },
-  {
-   "id": "a-archie-hahn",
-   "name": "Archie Hahn",
-   "country": "United States",
-   "sport": "Athletics",
-   "born": "1880",
-   "died": "1955",
-   "games": [
-    1904
-   ],
-   "gold": 3,
-   "silver": 0,
-   "bronze": 0,
-   "known": "The Milwaukee Meteor, winner of all three sprints in 1904.",
-   "photo": ""
-  },
-  {
-   "id": "a-dorando-pietri",
-   "name": "Dorando Pietri",
-   "country": "Italy",
-   "sport": "Athletics",
-   "born": "1885",
-   "died": "1942",
-   "games": [
-    1908
-   ],
-   "gold": 0,
-   "silver": 0,
-   "bronze": 0,
-   "known": "Disqualified after being helped over the 1908 marathon finish line; a celebrity ever after.",
-   "photo": ""
-  },
-  {
-   "id": "a-jim-thorpe",
-   "name": "Jim Thorpe",
-   "country": "United States",
-   "sport": "Athletics",
-   "born": "1887",
-   "died": "1953",
-   "games": [
-    1912
-   ],
-   "gold": 2,
-   "silver": 0,
-   "bronze": 0,
-   "known": "Pentathlon and decathlon champion who also played professional football and baseball.",
-   "photo": ""
-  },
-  {
-   "id": "a-hannes-kolehmainen",
-   "name": "Hannes Kolehmainen",
-   "country": "Finland",
-   "sport": "Athletics",
-   "born": "1889",
-   "died": "1966",
-   "games": [
-    1912,
-    1920
-   ],
-   "gold": 4,
-   "silver": 1,
-   "bronze": 0,
-   "known": "The first of the Flying Finns of distance running.",
-   "photo": ""
-  },
-  {
-   "id": "a-duke-kahanamoku",
-   "name": "Duke Kahanamoku",
-   "country": "United States",
-   "sport": "Swimming",
-   "born": "1890",
-   "died": "1968",
-   "games": [
-    1912,
-    1920,
-    1924
-   ],
-   "gold": 3,
-   "silver": 2,
-   "bronze": 0,
-   "known": "Hawaiian sprint champion who helped spread surfing around the world.",
-   "photo": ""
-  },
-  {
-   "id": "a-paavo-nurmi",
-   "name": "Paavo Nurmi",
-   "country": "Finland",
-   "sport": "Athletics",
-   "born": "1897",
-   "died": "1973",
-   "games": [
-    1920,
-    1924,
-    1928
-   ],
-   "gold": 9,
-   "silver": 3,
-   "bronze": 0,
-   "known": "The Flying Finn, who ran with a stopwatch in his hand.",
-   "photo": ""
-  },
-  {
-   "id": "a-nedo-nadi",
-   "name": "Nedo Nadi",
-   "country": "Italy",
-   "sport": "Fencing",
-   "born": "1894",
-   "died": "1940",
-   "games": [
-    1912,
-    1920
-   ],
-   "gold": 6,
-   "silver": 0,
-   "bronze": 0,
-   "known": "Won five fencing golds at the 1920 Games.",
-   "photo": ""
-  },
-  {
-   "id": "a-suzanne-lenglen",
-   "name": "Suzanne Lenglen",
-   "country": "France",
-   "sport": "Tennis",
-   "born": "1899",
-   "died": "1938",
-   "games": [
-    1920
-   ],
-   "gold": 2,
-   "silver": 0,
-   "bronze": 1,
-   "known": "French tennis star who changed women's tennis fashion and style.",
-   "photo": ""
-  },
-  {
-   "id": "a-johnny-weissmuller",
-   "name": "Johnny Weissmuller",
-   "country": "United States",
-   "sport": "Swimming, water polo",
-   "born": "1904",
-   "died": "1984",
-   "games": [
-    1924,
-    1928
-   ],
-   "gold": 5,
-   "silver": 0,
-   "bronze": 1,
-   "known": "Swimming champion who became Hollywood's Tarzan.",
-   "photo": ""
-  },
-  {
-   "id": "a-eric-liddell",
-   "name": "Eric Liddell",
-   "country": "Great Britain",
-   "sport": "Athletics",
-   "born": "1902",
-   "died": "1945",
-   "games": [
-    1924
-   ],
-   "gold": 1,
-   "silver": 0,
-   "bronze": 1,
-   "known": "Refused to race on a Sunday, won the 400 metres, and later became a missionary in China.",
-   "photo": ""
-  },
-  {
-   "id": "a-harold-abrahams",
-   "name": "Harold Abrahams",
-   "country": "Great Britain",
-   "sport": "Athletics",
-   "born": "1899",
-   "died": "1978",
-   "games": [
-    1920,
-    1924
-   ],
-   "gold": 1,
-   "silver": 1,
-   "bronze": 0,
-   "known": "Won the 1924 Olympic 100 metres; portrayed in Chariots of Fire.",
-   "photo": ""
-  },
-  {
-   "id": "a-dhyan-chand",
-   "name": "Dhyan Chand",
-   "country": "India",
-   "sport": "Field hockey",
-   "born": "1905",
-   "died": "1979",
-   "games": [
-    1928,
-    1932,
-    1936
-   ],
-   "gold": 3,
-   "silver": 0,
-   "bronze": 0,
-   "known": "The Wizard of hockey, famed for his ball control.",
-   "photo": ""
-  },
-  {
-   "id": "a-babe-didrikson",
-   "name": "Babe Didrikson",
-   "country": "United States",
-   "sport": "Athletics",
-   "born": "1911",
-   "died": "1956",
-   "games": [
-    1932
-   ],
-   "gold": 2,
-   "silver": 1,
-   "bronze": 0,
-   "known": "All-round sportswoman who later dominated women's golf.",
-   "photo": ""
-  },
-  {
-   "id": "a-jesse-owens",
-   "name": "Jesse Owens",
-   "country": "United States",
-   "sport": "Athletics",
-   "born": "1913",
-   "died": "1980",
-   "games": [
-    1936
-   ],
-   "gold": 4,
-   "silver": 0,
-   "bronze": 0,
-   "known": "Won four golds in Berlin in 1936.",
-   "photo": ""
-  },
-  {
-   "id": "a-sohn-kee-chung",
-   "name": "Sohn Kee-chung",
-   "country": "Korea",
-   "sport": "Athletics",
-   "born": "1912",
-   "died": "2002",
-   "games": [
-    1936
-   ],
-   "gold": 1,
-   "silver": 0,
-   "bronze": 0,
-   "known": "Korean marathon champion forced to run for Japan; he carried the torch at Seoul 1988.",
-   "photo": ""
-  },
-  {
-   "id": "a-luz-long",
-   "name": "Luz Long",
-   "country": "Germany",
-   "sport": "Athletics",
-   "born": "1913",
-   "died": "1943",
-   "games": [
-    1936
-   ],
-   "gold": 0,
-   "silver": 1,
-   "bronze": 0,
-   "known": "Long jumper remembered for his friendship with Jesse Owens.",
-   "photo": ""
-  },
-  {
-   "id": "a-fanny-blankers-koen",
-   "name": "Fanny Blankers-Koen",
-   "country": "Netherlands",
-   "sport": "Athletics",
-   "born": "1918",
-   "died": "2004",
-   "games": [
-    1936,
-    1948
-   ],
-   "gold": 4,
-   "silver": 0,
-   "bronze": 0,
-   "known": "The Flying Housewife, winner of four golds in 1948.",
-   "photo": ""
-  },
-  {
-   "id": "a-bob-mathias",
-   "name": "Bob Mathias",
-   "country": "United States",
-   "sport": "Athletics",
-   "born": "1930",
-   "died": "2006",
-   "games": [
-    1948,
-    1952
-   ],
-   "gold": 2,
-   "silver": 0,
-   "bronze": 0,
-   "known": "Youngest male Olympic athletics champion when he won the 1948 decathlon at 17.",
-   "photo": ""
-  },
-  {
-   "id": "a-emil-zatopek",
-   "name": "Emil Zátopek",
-   "country": "Czechoslovakia",
-   "sport": "Athletics",
-   "born": "1922",
-   "died": "2000",
-   "games": [
-    1948,
-    1952,
-    1956
-   ],
-   "gold": 4,
-   "silver": 1,
-   "bronze": 0,
-   "known": "The Czech Locomotive, unique winner of the 5000 m, 10,000 m and marathon at one Games.",
-   "photo": ""
-  },
-  {
-   "id": "a-dawn-fraser",
-   "name": "Dawn Fraser",
-   "country": "Australia",
-   "sport": "Swimming",
-   "born": "1937",
-   "died": "",
-   "games": [
-    1956,
-    1960,
-    1964
-   ],
-   "gold": 4,
-   "silver": 4,
-   "bronze": 0,
-   "known": "First swimmer to win the same individual event at three Games.",
-   "photo": ""
-  },
-  {
-   "id": "a-betty-cuthbert",
-   "name": "Betty Cuthbert",
-   "country": "Australia",
-   "sport": "Athletics",
-   "born": "1938",
-   "died": "2017",
-   "games": [
-    1956,
-    1960,
-    1964
-   ],
-   "gold": 4,
-   "silver": 0,
-   "bronze": 0,
-   "known": "The Golden Girl of Australian sprinting.",
-   "photo": ""
-  },
-  {
-   "id": "a-laszlo-papp",
-   "name": "László Papp",
-   "country": "Hungary",
-   "sport": "Boxing",
-   "born": "1926",
-   "died": "2003",
-   "games": [
-    1948,
-    1952,
-    1956
-   ],
-   "gold": 3,
-   "silver": 0,
-   "bronze": 0,
-   "known": "First boxer to win three Olympic golds.",
-   "photo": ""
-  },
-  {
-   "id": "a-larisa-latynina",
-   "name": "Larisa Latynina",
-   "country": "Soviet Union",
-   "sport": "Gymnastics",
-   "born": "1934",
-   "died": "",
-   "games": [
-    1956,
-    1960,
-    1964
-   ],
-   "gold": 9,
-   "silver": 5,
-   "bronze": 4,
-   "known": "Held the record for most Olympic medals for 48 years.",
-   "photo": ""
-  },
-  {
    "id": "a-abebe-bikila",
    "name": "Abebe Bikila",
    "country": "Ethiopia",
@@ -1587,174 +1067,6 @@
    "silver": 0,
    "bronze": 0,
    "known": "First person to win the Olympic marathon twice, the first time barefoot.",
-   "photo": ""
-  },
-  {
-   "id": "a-muhammad-ali",
-   "name": "Muhammad Ali",
-   "country": "United States",
-   "sport": "Boxing",
-   "born": "1942",
-   "died": "2016",
-   "games": [
-    1960
-   ],
-   "gold": 1,
-   "silver": 0,
-   "bronze": 0,
-   "known": "Won gold as Cassius Clay; later world heavyweight champion and lit the cauldron in 1996.",
-   "photo": ""
-  },
-  {
-   "id": "a-wilma-rudolph",
-   "name": "Wilma Rudolph",
-   "country": "United States",
-   "sport": "Athletics",
-   "born": "1940",
-   "died": "1994",
-   "games": [
-    1956,
-    1960
-   ],
-   "gold": 3,
-   "silver": 0,
-   "bronze": 1,
-   "known": "Overcame polio to become the fastest woman in the world.",
-   "photo": ""
-  },
-  {
-   "id": "a-vera-caslavska",
-   "name": "Věra Čáslavská",
-   "country": "Czechoslovakia",
-   "sport": "Gymnastics",
-   "born": "1942",
-   "died": "2016",
-   "games": [
-    1960,
-    1964,
-    1968
-   ],
-   "gold": 7,
-   "silver": 4,
-   "bronze": 0,
-   "known": "Gymnastics champion who protested the Soviet invasion on the podium.",
-   "photo": ""
-  },
-  {
-   "id": "a-bob-beamon",
-   "name": "Bob Beamon",
-   "country": "United States",
-   "sport": "Athletics",
-   "born": "1946",
-   "died": "",
-   "games": [
-    1968
-   ],
-   "gold": 1,
-   "silver": 0,
-   "bronze": 0,
-   "known": "Jumped 8.90 metres in 1968, a record that lasted 23 years.",
-   "photo": ""
-  },
-  {
-   "id": "a-dick-fosbury",
-   "name": "Dick Fosbury",
-   "country": "United States",
-   "sport": "Athletics",
-   "born": "1947",
-   "died": "2023",
-   "games": [
-    1968
-   ],
-   "gold": 1,
-   "silver": 0,
-   "bronze": 0,
-   "known": "Changed high jumping forever with the Fosbury flop.",
-   "photo": ""
-  },
-  {
-   "id": "a-tommie-smith",
-   "name": "Tommie Smith",
-   "country": "United States",
-   "sport": "Athletics",
-   "born": "1944",
-   "died": "",
-   "games": [
-    1968
-   ],
-   "gold": 1,
-   "silver": 0,
-   "bronze": 0,
-   "known": "200 metres champion who raised a gloved fist on the podium.",
-   "photo": ""
-  },
-  {
-   "id": "a-mark-spitz",
-   "name": "Mark Spitz",
-   "country": "United States",
-   "sport": "Swimming",
-   "born": "1950",
-   "died": "",
-   "games": [
-    1968,
-    1972
-   ],
-   "gold": 9,
-   "silver": 1,
-   "bronze": 1,
-   "known": "Won seven golds, all in world records, in 1972.",
-   "photo": ""
-  },
-  {
-   "id": "a-olga-korbut",
-   "name": "Olga Korbut",
-   "country": "Soviet Union",
-   "sport": "Gymnastics",
-   "born": "1955",
-   "died": "",
-   "games": [
-    1972,
-    1976
-   ],
-   "gold": 4,
-   "silver": 2,
-   "bronze": 0,
-   "known": "Brought new daring moves and huge popularity to gymnastics.",
-   "photo": ""
-  },
-  {
-   "id": "a-lasse-viren",
-   "name": "Lasse Virén",
-   "country": "Finland",
-   "sport": "Athletics",
-   "born": "1949",
-   "died": "",
-   "games": [
-    1972,
-    1976,
-    1980
-   ],
-   "gold": 4,
-   "silver": 0,
-   "bronze": 0,
-   "known": "Won the 5000 and 10,000 metres at two Games.",
-   "photo": ""
-  },
-  {
-   "id": "a-nadia-comaneci",
-   "name": "Nadia Comăneci",
-   "country": "Romania",
-   "sport": "Gymnastics",
-   "born": "1961",
-   "died": "",
-   "games": [
-    1976,
-    1980
-   ],
-   "gold": 5,
-   "silver": 3,
-   "bronze": 1,
-   "known": "First gymnast to score a perfect 10 at the Olympics.",
    "photo": ""
   },
   {
@@ -1776,76 +1088,6 @@
    "photo": ""
   },
   {
-   "id": "a-kornelia-ender",
-   "name": "Kornelia Ender",
-   "country": "East Germany",
-   "sport": "Swimming",
-   "born": "1958",
-   "died": "",
-   "games": [
-    1972,
-    1976
-   ],
-   "gold": 4,
-   "silver": 4,
-   "bronze": 0,
-   "known": "Won four golds in Montreal.",
-   "photo": ""
-  },
-  {
-   "id": "a-sebastian-coe",
-   "name": "Sebastian Coe",
-   "country": "Great Britain",
-   "sport": "Athletics",
-   "born": "1956",
-   "died": "",
-   "games": [
-    1980,
-    1984
-   ],
-   "gold": 2,
-   "silver": 2,
-   "bronze": 0,
-   "known": "Two-time 1500 metres champion; later led the London 2012 organising committee.",
-   "photo": ""
-  },
-  {
-   "id": "a-steve-ovett",
-   "name": "Steve Ovett",
-   "country": "Great Britain",
-   "sport": "Athletics",
-   "born": "1955",
-   "died": "",
-   "games": [
-    1976,
-    1980,
-    1984
-   ],
-   "gold": 1,
-   "silver": 0,
-   "bronze": 1,
-   "known": "Coe's great rival, winner of the 1980 800 metres.",
-   "photo": ""
-  },
-  {
-   "id": "a-teofilo-stevenson",
-   "name": "Teófilo Stevenson",
-   "country": "Cuba",
-   "sport": "Boxing",
-   "born": "1952",
-   "died": "2012",
-   "games": [
-    1972,
-    1976,
-    1980
-   ],
-   "gold": 3,
-   "silver": 0,
-   "bronze": 0,
-   "known": "Heavyweight champion who turned down professional offers.",
-   "photo": ""
-  },
-  {
    "id": "a-aleksandr-dityatin",
    "name": "Aleksandr Dityatin",
    "country": "Soviet Union",
@@ -1860,6 +1102,196 @@
    "silver": 6,
    "bronze": 1,
    "known": "Won a medal in every men's gymnastics event in 1980.",
+   "photo": ""
+  },
+  {
+   "id": "a-alfred-hajos",
+   "name": "Alfréd Hajós",
+   "country": "Hungary",
+   "sport": "Swimming",
+   "born": "1878",
+   "died": "1955",
+   "games": [
+    1896
+   ],
+   "gold": 2,
+   "silver": 0,
+   "bronze": 0,
+   "known": "Hungary's first Olympic champion; later an architect who won an art competition medal.",
+   "photo": ""
+  },
+  {
+   "id": "a-allyson-felix",
+   "name": "Allyson Felix",
+   "country": "United States",
+   "sport": "Athletics",
+   "born": "1985",
+   "died": "",
+   "games": [
+    2004,
+    2008,
+    2012,
+    2016,
+    2020
+   ],
+   "gold": 7,
+   "silver": 3,
+   "bronze": 1,
+   "known": "The most decorated American track and field athlete.",
+   "photo": ""
+  },
+  {
+   "id": "a-alvin-kraenzlein",
+   "name": "Alvin Kraenzlein",
+   "country": "United States",
+   "sport": "Athletics",
+   "born": "1876",
+   "died": "1928",
+   "games": [
+    1900
+   ],
+   "gold": 4,
+   "silver": 0,
+   "bronze": 0,
+   "known": "Won four individual track and field titles at one Games.",
+   "photo": ""
+  },
+  {
+   "id": "a-archie-hahn",
+   "name": "Archie Hahn",
+   "country": "United States",
+   "sport": "Athletics",
+   "born": "1880",
+   "died": "1955",
+   "games": [
+    1904
+   ],
+   "gold": 3,
+   "silver": 0,
+   "bronze": 0,
+   "known": "The Milwaukee Meteor, winner of all three sprints in 1904.",
+   "photo": ""
+  },
+  {
+   "id": "a-armand-duplantis",
+   "name": "Armand Duplantis",
+   "country": "Sweden",
+   "sport": "Athletics",
+   "born": "1999",
+   "died": "",
+   "games": [
+    2020,
+    2024
+   ],
+   "gold": 2,
+   "silver": 0,
+   "bronze": 0,
+   "known": "Pole vault world record holder, Mondo.",
+   "photo": ""
+  },
+  {
+   "id": "a-babe-didrikson",
+   "name": "Babe Didrikson",
+   "country": "United States",
+   "sport": "Athletics",
+   "born": "1911",
+   "died": "1956",
+   "games": [
+    1932
+   ],
+   "gold": 2,
+   "silver": 1,
+   "bronze": 0,
+   "known": "All-round sportswoman who later dominated women's golf.",
+   "photo": ""
+  },
+  {
+   "id": "a-betty-cuthbert",
+   "name": "Betty Cuthbert",
+   "country": "Australia",
+   "sport": "Athletics",
+   "born": "1938",
+   "died": "2017",
+   "games": [
+    1956,
+    1960,
+    1964
+   ],
+   "gold": 4,
+   "silver": 0,
+   "bronze": 0,
+   "known": "The Golden Girl of Australian sprinting.",
+   "photo": ""
+  },
+  {
+   "id": "a-birgit-fischer",
+   "name": "Birgit Fischer",
+   "country": "Germany",
+   "sport": "Canoeing",
+   "born": "1962",
+   "died": "",
+   "games": [
+    1980,
+    1988,
+    1992,
+    1996,
+    2000,
+    2004
+   ],
+   "gold": 8,
+   "silver": 4,
+   "bronze": 0,
+   "known": "Won canoe golds 24 years apart.",
+   "photo": ""
+  },
+  {
+   "id": "a-bob-beamon",
+   "name": "Bob Beamon",
+   "country": "United States",
+   "sport": "Athletics",
+   "born": "1946",
+   "died": "",
+   "games": [
+    1968
+   ],
+   "gold": 1,
+   "silver": 0,
+   "bronze": 0,
+   "known": "Jumped 8.90 metres in 1968, a record that lasted 23 years.",
+   "photo": ""
+  },
+  {
+   "id": "a-bob-mathias",
+   "name": "Bob Mathias",
+   "country": "United States",
+   "sport": "Athletics",
+   "born": "1930",
+   "died": "2006",
+   "games": [
+    1948,
+    1952
+   ],
+   "gold": 2,
+   "silver": 0,
+   "bronze": 0,
+   "known": "Youngest male Olympic athletics champion when he won the 1948 decathlon at 17.",
+   "photo": ""
+  },
+  {
+   "id": "a-busenaz-surmeneli",
+   "name": "Busenaz Sürmeneli",
+   "country": "Turkey",
+   "sport": "Boxing",
+   "born": "1998",
+   "died": "",
+   "games": [
+    2020,
+    2024
+   ],
+   "gold": 1,
+   "silver": 0,
+   "bronze": 0,
+   "known": "Won Turkey's first Olympic boxing gold.",
    "photo": ""
   },
   {
@@ -1882,155 +1314,71 @@
    "photo": ""
   },
   {
-   "id": "a-joan-benoit",
-   "name": "Joan Benoit",
-   "country": "United States",
-   "sport": "Athletics",
-   "born": "1957",
-   "died": "",
+   "id": "a-carl-schuhmann",
+   "name": "Carl Schuhmann",
+   "country": "Germany",
+   "sport": "Gymnastics, wrestling",
+   "born": "1869",
+   "died": "1946",
    "games": [
-    1984
-   ],
-   "gold": 1,
-   "silver": 0,
-   "bronze": 0,
-   "known": "Winner of the first women's Olympic marathon.",
-   "photo": ""
-  },
-  {
-   "id": "a-mary-lou-retton",
-   "name": "Mary Lou Retton",
-   "country": "United States",
-   "sport": "Gymnastics",
-   "born": "1968",
-   "died": "",
-   "games": [
-    1984
-   ],
-   "gold": 1,
-   "silver": 2,
-   "bronze": 2,
-   "known": "First American woman to win the gymnastics all-around.",
-   "photo": ""
-  },
-  {
-   "id": "a-nawal-el-moutawakel",
-   "name": "Nawal El Moutawakel",
-   "country": "Morocco",
-   "sport": "Athletics",
-   "born": "1962",
-   "died": "",
-   "games": [
-    1984
-   ],
-   "gold": 1,
-   "silver": 0,
-   "bronze": 0,
-   "known": "First Muslim woman from Africa to win Olympic gold.",
-   "photo": ""
-  },
-  {
-   "id": "a-florence-griffith-joyner",
-   "name": "Florence Griffith Joyner",
-   "country": "United States",
-   "sport": "Athletics",
-   "born": "1959",
-   "died": "1998",
-   "games": [
-    1984,
-    1988
-   ],
-   "gold": 3,
-   "silver": 2,
-   "bronze": 0,
-   "known": "Flo-Jo, holder of the 100 and 200 metres world records.",
-   "photo": ""
-  },
-  {
-   "id": "a-kristin-otto",
-   "name": "Kristin Otto",
-   "country": "East Germany",
-   "sport": "Swimming",
-   "born": "1966",
-   "died": "",
-   "games": [
-    1988
-   ],
-   "gold": 6,
-   "silver": 0,
-   "bronze": 0,
-   "known": "Won six golds at one Games in 1988.",
-   "photo": ""
-  },
-  {
-   "id": "a-matt-biondi",
-   "name": "Matt Biondi",
-   "country": "United States",
-   "sport": "Swimming",
-   "born": "1965",
-   "died": "",
-   "games": [
-    1984,
-    1988,
-    1992
-   ],
-   "gold": 8,
-   "silver": 2,
-   "bronze": 1,
-   "known": "Sprint freestyle star who won five golds in Seoul.",
-   "photo": ""
-  },
-  {
-   "id": "a-naim-suleymanoglu",
-   "name": "Naim Süleymanoğlu",
-   "country": "Turkey",
-   "sport": "Weightlifting",
-   "born": "1967",
-   "died": "2017",
-   "games": [
-    1988,
-    1992,
-    1996
-   ],
-   "gold": 3,
-   "silver": 0,
-   "bronze": 0,
-   "known": "Pocket Hercules, the first weightlifter to win three Olympic golds.",
-   "photo": ""
-  },
-  {
-   "id": "a-greg-louganis",
-   "name": "Greg Louganis",
-   "country": "United States",
-   "sport": "Diving",
-   "born": "1960",
-   "died": "",
-   "games": [
-    1976,
-    1984,
-    1988
+    1896
    ],
    "gold": 4,
-   "silver": 1,
+   "silver": 0,
    "bronze": 0,
-   "known": "Won springboard and platform gold at two Games.",
+   "known": "Won four titles in 1896 in two different sports.",
    "photo": ""
   },
   {
-   "id": "a-vitaly-scherbo",
-   "name": "Vitaly Scherbo",
-   "country": "Belarus",
-   "sport": "Gymnastics",
-   "born": "1972",
+   "id": "a-cathy-freeman",
+   "name": "Cathy Freeman",
+   "country": "Australia",
+   "sport": "Athletics",
+   "born": "1973",
    "died": "",
    "games": [
     1992,
-    1996
+    1996,
+    2000
    ],
-   "gold": 6,
+   "gold": 1,
+   "silver": 1,
+   "bronze": 0,
+   "known": "Lit the cauldron and won the 400 metres at her home Games.",
+   "photo": ""
+  },
+  {
+   "id": "a-charlotte-cooper",
+   "name": "Charlotte Cooper",
+   "country": "Great Britain",
+   "sport": "Tennis",
+   "born": "1870",
+   "died": "1966",
+   "games": [
+    1900
+   ],
+   "gold": 2,
    "silver": 0,
-   "bronze": 4,
-   "known": "Won six golds in Barcelona for the Unified Team.",
+   "bronze": 0,
+   "known": "First individual female Olympic champion.",
+   "photo": ""
+  },
+  {
+   "id": "a-dawn-fraser",
+   "name": "Dawn Fraser",
+   "country": "Australia",
+   "sport": "Swimming",
+   "born": "1937",
+   "died": "",
+   "games": [
+    1956,
+    1960,
+    1964
+   ],
+   "gold": 4,
+   "silver": 4,
+   "bronze": 0,
+   "known": "First swimmer to win the same individual event at three Games.",
    "photo": ""
   },
   {
@@ -2053,114 +1401,190 @@
    "photo": ""
   },
   {
-   "id": "a-michael-johnson",
-   "name": "Michael Johnson",
+   "id": "a-dhyan-chand",
+   "name": "Dhyan Chand",
+   "country": "India",
+   "sport": "Field hockey",
+   "born": "1905",
+   "died": "1979",
+   "games": [
+    1928,
+    1932,
+    1936
+   ],
+   "gold": 3,
+   "silver": 0,
+   "bronze": 0,
+   "known": "The Wizard of hockey, famed for his ball control.",
+   "photo": ""
+  },
+  {
+   "id": "a-dick-fosbury",
+   "name": "Dick Fosbury",
    "country": "United States",
    "sport": "Athletics",
-   "born": "1967",
+   "born": "1947",
+   "died": "2023",
+   "games": [
+    1968
+   ],
+   "gold": 1,
+   "silver": 0,
+   "bronze": 0,
+   "known": "Changed high jumping forever with the Fosbury flop.",
+   "photo": ""
+  },
+  {
+   "id": "a-dorando-pietri",
+   "name": "Dorando Pietri",
+   "country": "Italy",
+   "sport": "Athletics",
+   "born": "1885",
+   "died": "1942",
+   "games": [
+    1908
+   ],
+   "gold": 0,
+   "silver": 0,
+   "bronze": 0,
+   "known": "Disqualified after being helped over the 1908 marathon finish line; a celebrity ever after.",
+   "photo": ""
+  },
+  {
+   "id": "a-duke-kahanamoku",
+   "name": "Duke Kahanamoku",
+   "country": "United States",
+   "sport": "Swimming",
+   "born": "1890",
+   "died": "1968",
+   "games": [
+    1912,
+    1920,
+    1924
+   ],
+   "gold": 3,
+   "silver": 2,
+   "bronze": 0,
+   "known": "Hawaiian sprint champion who helped spread surfing around the world.",
+   "photo": ""
+  },
+  {
+   "id": "a-elaine-thompson-herah",
+   "name": "Elaine Thompson-Herah",
+   "country": "Jamaica",
+   "sport": "Athletics",
+   "born": "1992",
    "died": "",
    "games": [
-    1992,
-    1996,
-    2000
+    2016,
+    2020
+   ],
+   "gold": 5,
+   "silver": 1,
+   "bronze": 0,
+   "known": "Won the 100 and 200 metres at two Games.",
+   "photo": ""
+  },
+  {
+   "id": "a-emil-zatopek",
+   "name": "Emil Zátopek",
+   "country": "Czechoslovakia",
+   "sport": "Athletics",
+   "born": "1922",
+   "died": "2000",
+   "games": [
+    1948,
+    1952,
+    1956
+   ],
+   "gold": 4,
+   "silver": 1,
+   "bronze": 0,
+   "known": "The Czech Locomotive, unique winner of the 5000 m, 10,000 m and marathon at one Games.",
+   "photo": ""
+  },
+  {
+   "id": "a-eric-liddell",
+   "name": "Eric Liddell",
+   "country": "Great Britain",
+   "sport": "Athletics",
+   "born": "1902",
+   "died": "1945",
+   "games": [
+    1924
+   ],
+   "gold": 1,
+   "silver": 0,
+   "bronze": 1,
+   "known": "Refused to race on a Sunday, won the 400 metres, and later became a missionary in China.",
+   "photo": ""
+  },
+  {
+   "id": "a-fanny-blankers-koen",
+   "name": "Fanny Blankers-Koen",
+   "country": "Netherlands",
+   "sport": "Athletics",
+   "born": "1918",
+   "died": "2004",
+   "games": [
+    1936,
+    1948
    ],
    "gold": 4,
    "silver": 0,
    "bronze": 0,
-   "known": "Won the 200 and 400 metres in Atlanta in golden shoes.",
+   "known": "The Flying Housewife, winner of four golds in 1948.",
    "photo": ""
   },
   {
-   "id": "a-kerri-strug",
-   "name": "Kerri Strug",
+   "id": "a-florence-griffith-joyner",
+   "name": "Florence Griffith Joyner",
    "country": "United States",
-   "sport": "Gymnastics",
-   "born": "1977",
-   "died": "",
-   "games": [
-    1992,
-    1996
-   ],
-   "gold": 1,
-   "silver": 0,
-   "bronze": 1,
-   "known": "Landed a vault on an injured ankle in 1996.",
-   "photo": ""
-  },
-  {
-   "id": "a-cathy-freeman",
-   "name": "Cathy Freeman",
-   "country": "Australia",
    "sport": "Athletics",
-   "born": "1973",
-   "died": "",
-   "games": [
-    1992,
-    1996,
-    2000
-   ],
-   "gold": 1,
-   "silver": 1,
-   "bronze": 0,
-   "known": "Lit the cauldron and won the 400 metres at her home Games.",
-   "photo": ""
-  },
-  {
-   "id": "a-ian-thorpe",
-   "name": "Ian Thorpe",
-   "country": "Australia",
-   "sport": "Swimming",
-   "born": "1982",
-   "died": "",
-   "games": [
-    2000,
-    2004
-   ],
-   "gold": 5,
-   "silver": 3,
-   "bronze": 1,
-   "known": "The Thorpedo, Australia's most successful Olympian for years.",
-   "photo": ""
-  },
-  {
-   "id": "a-steve-redgrave",
-   "name": "Steve Redgrave",
-   "country": "Great Britain",
-   "sport": "Rowing",
-   "born": "1962",
-   "died": "",
+   "born": "1959",
+   "died": "1998",
    "games": [
     1984,
-    1988,
-    1992,
-    1996,
-    2000
+    1988
    ],
-   "gold": 5,
-   "silver": 0,
-   "bronze": 1,
-   "known": "Won rowing gold at five Games in a row.",
+   "gold": 3,
+   "silver": 2,
+   "bronze": 0,
+   "known": "Flo-Jo, holder of the 100 and 200 metres world records.",
    "photo": ""
   },
   {
-   "id": "a-birgit-fischer",
-   "name": "Birgit Fischer",
-   "country": "Germany",
-   "sport": "Canoeing",
-   "born": "1962",
+   "id": "a-george-eyser",
+   "name": "George Eyser",
+   "country": "United States",
+   "sport": "Gymnastics",
+   "born": "1870",
+   "died": "1919",
+   "games": [
+    1904
+   ],
+   "gold": 3,
+   "silver": 2,
+   "bronze": 1,
+   "known": "Won six gymnastics medals with a wooden leg.",
+   "photo": ""
+  },
+  {
+   "id": "a-greg-louganis",
+   "name": "Greg Louganis",
+   "country": "United States",
+   "sport": "Diving",
+   "born": "1960",
    "died": "",
    "games": [
-    1980,
-    1988,
-    1992,
-    1996,
-    2000,
-    2004
+    1976,
+    1984,
+    1988
    ],
-   "gold": 8,
-   "silver": 4,
+   "gold": 4,
+   "silver": 1,
    "bronze": 0,
-   "known": "Won canoe golds 24 years apart.",
+   "known": "Won springboard and platform gold at two Games.",
    "photo": ""
   },
   {
@@ -2200,23 +1624,37 @@
    "photo": ""
   },
   {
-   "id": "a-michael-phelps",
-   "name": "Michael Phelps",
-   "country": "United States",
-   "sport": "Swimming",
-   "born": "1985",
-   "died": "",
+   "id": "a-hannes-kolehmainen",
+   "name": "Hannes Kolehmainen",
+   "country": "Finland",
+   "sport": "Athletics",
+   "born": "1889",
+   "died": "1966",
    "games": [
-    2000,
-    2004,
-    2008,
-    2012,
-    2016
+    1912,
+    1920
    ],
-   "gold": 23,
-   "silver": 3,
-   "bronze": 2,
-   "known": "The most decorated Olympian of all time, with 28 medals.",
+   "gold": 4,
+   "silver": 1,
+   "bronze": 0,
+   "known": "The first of the Flying Finns of distance running.",
+   "photo": ""
+  },
+  {
+   "id": "a-harold-abrahams",
+   "name": "Harold Abrahams",
+   "country": "Great Britain",
+   "sport": "Athletics",
+   "born": "1899",
+   "died": "1978",
+   "games": [
+    1920,
+    1924
+   ],
+   "gold": 1,
+   "silver": 1,
+   "bronze": 0,
+   "known": "Won the 1924 Olympic 100 metres; portrayed in Chariots of Fire.",
    "photo": ""
   },
   {
@@ -2238,22 +1676,121 @@
    "photo": ""
   },
   {
-   "id": "a-usain-bolt",
-   "name": "Usain Bolt",
-   "country": "Jamaica",
-   "sport": "Athletics",
-   "born": "1986",
+   "id": "a-ian-thorpe",
+   "name": "Ian Thorpe",
+   "country": "Australia",
+   "sport": "Swimming",
+   "born": "1982",
    "died": "",
    "games": [
-    2004,
-    2008,
-    2012,
-    2016
+    2000,
+    2004
    ],
-   "gold": 8,
+   "gold": 5,
+   "silver": 3,
+   "bronze": 1,
+   "known": "The Thorpedo, Australia's most successful Olympian for years.",
+   "photo": ""
+  },
+  {
+   "id": "a-james-connolly",
+   "name": "James Connolly",
+   "country": "United States",
+   "sport": "Athletics",
+   "born": "1868",
+   "died": "1957",
+   "games": [
+    1896,
+    1900
+   ],
+   "gold": 1,
+   "silver": 2,
+   "bronze": 1,
+   "known": "First champion of the modern Olympics, in the triple jump of 1896.",
+   "photo": ""
+  },
+  {
+   "id": "a-jesse-owens",
+   "name": "Jesse Owens",
+   "country": "United States",
+   "sport": "Athletics",
+   "born": "1913",
+   "died": "1980",
+   "games": [
+    1936
+   ],
+   "gold": 4,
    "silver": 0,
    "bronze": 0,
-   "known": "Won the 100 and 200 metres at three Games in a row.",
+   "known": "Won four golds in Berlin in 1936.",
+   "photo": ""
+  },
+  {
+   "id": "a-jim-thorpe",
+   "name": "Jim Thorpe",
+   "country": "United States",
+   "sport": "Athletics",
+   "born": "1887",
+   "died": "1953",
+   "games": [
+    1912
+   ],
+   "gold": 2,
+   "silver": 0,
+   "bronze": 0,
+   "known": "Pentathlon and decathlon champion who also played professional football and baseball.",
+   "photo": ""
+  },
+  {
+   "id": "a-joan-benoit",
+   "name": "Joan Benoit",
+   "country": "United States",
+   "sport": "Athletics",
+   "born": "1957",
+   "died": "",
+   "games": [
+    1984
+   ],
+   "gold": 1,
+   "silver": 0,
+   "bronze": 0,
+   "known": "Winner of the first women's Olympic marathon.",
+   "photo": ""
+  },
+  {
+   "id": "a-johnny-weissmuller",
+   "name": "Johnny Weissmuller",
+   "country": "United States",
+   "sport": "Swimming, water polo",
+   "born": "1904",
+   "died": "1984",
+   "games": [
+    1924,
+    1928
+   ],
+   "gold": 5,
+   "silver": 0,
+   "bronze": 1,
+   "known": "Swimming champion who became Hollywood's Tarzan.",
+   "photo": ""
+  },
+  {
+   "id": "a-katie-ledecky",
+   "name": "Katie Ledecky",
+   "country": "United States",
+   "sport": "Swimming",
+   "born": "1997",
+   "died": "",
+   "games": [
+    2012,
+    2016,
+    2020,
+    2024
+   ],
+   "gold": 9,
+   "silver": 4,
+   "bronze": 1,
+   "known": "Distance freestyle champion at four Games in a row.",
    "photo": ""
   },
   {
@@ -2275,6 +1812,232 @@
    "photo": ""
   },
   {
+   "id": "a-kerri-strug",
+   "name": "Kerri Strug",
+   "country": "United States",
+   "sport": "Gymnastics",
+   "born": "1977",
+   "died": "",
+   "games": [
+    1992,
+    1996
+   ],
+   "gold": 1,
+   "silver": 0,
+   "bronze": 1,
+   "known": "Landed a vault on an injured ankle in 1996.",
+   "photo": ""
+  },
+  {
+   "id": "a-kornelia-ender",
+   "name": "Kornelia Ender",
+   "country": "East Germany",
+   "sport": "Swimming",
+   "born": "1958",
+   "died": "",
+   "games": [
+    1972,
+    1976
+   ],
+   "gold": 4,
+   "silver": 4,
+   "bronze": 0,
+   "known": "Won four golds in Montreal.",
+   "photo": ""
+  },
+  {
+   "id": "a-kristin-otto",
+   "name": "Kristin Otto",
+   "country": "East Germany",
+   "sport": "Swimming",
+   "born": "1966",
+   "died": "",
+   "games": [
+    1988
+   ],
+   "gold": 6,
+   "silver": 0,
+   "bronze": 0,
+   "known": "Won six golds at one Games in 1988.",
+   "photo": ""
+  },
+  {
+   "id": "a-larisa-latynina",
+   "name": "Larisa Latynina",
+   "country": "Soviet Union",
+   "sport": "Gymnastics",
+   "born": "1934",
+   "died": "",
+   "games": [
+    1956,
+    1960,
+    1964
+   ],
+   "gold": 9,
+   "silver": 5,
+   "bronze": 4,
+   "known": "Held the record for most Olympic medals for 48 years.",
+   "photo": ""
+  },
+  {
+   "id": "a-lasse-viren",
+   "name": "Lasse Virén",
+   "country": "Finland",
+   "sport": "Athletics",
+   "born": "1949",
+   "died": "",
+   "games": [
+    1972,
+    1976,
+    1980
+   ],
+   "gold": 4,
+   "silver": 0,
+   "bronze": 0,
+   "known": "Won the 5000 and 10,000 metres at two Games.",
+   "photo": ""
+  },
+  {
+   "id": "a-laszlo-papp",
+   "name": "László Papp",
+   "country": "Hungary",
+   "sport": "Boxing",
+   "born": "1926",
+   "died": "2003",
+   "games": [
+    1948,
+    1952,
+    1956
+   ],
+   "gold": 3,
+   "silver": 0,
+   "bronze": 0,
+   "known": "First boxer to win three Olympic golds.",
+   "photo": ""
+  },
+  {
+   "id": "a-leon-marchand",
+   "name": "Léon Marchand",
+   "country": "France",
+   "sport": "Swimming",
+   "born": "2002",
+   "died": "",
+   "games": [
+    2020,
+    2024
+   ],
+   "gold": 4,
+   "silver": 0,
+   "bronze": 1,
+   "known": "Won four individual golds at his home Games in Paris.",
+   "photo": ""
+  },
+  {
+   "id": "a-luz-long",
+   "name": "Luz Long",
+   "country": "Germany",
+   "sport": "Athletics",
+   "born": "1913",
+   "died": "1943",
+   "games": [
+    1936
+   ],
+   "gold": 0,
+   "silver": 1,
+   "bronze": 0,
+   "known": "Long jumper remembered for his friendship with Jesse Owens.",
+   "photo": ""
+  },
+  {
+   "id": "a-mark-spitz",
+   "name": "Mark Spitz",
+   "country": "United States",
+   "sport": "Swimming",
+   "born": "1950",
+   "died": "",
+   "games": [
+    1968,
+    1972
+   ],
+   "gold": 9,
+   "silver": 1,
+   "bronze": 1,
+   "known": "Won seven golds, all in world records, in 1972.",
+   "photo": ""
+  },
+  {
+   "id": "a-mary-lou-retton",
+   "name": "Mary Lou Retton",
+   "country": "United States",
+   "sport": "Gymnastics",
+   "born": "1968",
+   "died": "",
+   "games": [
+    1984
+   ],
+   "gold": 1,
+   "silver": 2,
+   "bronze": 2,
+   "known": "First American woman to win the gymnastics all-around.",
+   "photo": ""
+  },
+  {
+   "id": "a-matt-biondi",
+   "name": "Matt Biondi",
+   "country": "United States",
+   "sport": "Swimming",
+   "born": "1965",
+   "died": "",
+   "games": [
+    1984,
+    1988,
+    1992
+   ],
+   "gold": 8,
+   "silver": 2,
+   "bronze": 1,
+   "known": "Sprint freestyle star who won five golds in Seoul.",
+   "photo": ""
+  },
+  {
+   "id": "a-michael-johnson",
+   "name": "Michael Johnson",
+   "country": "United States",
+   "sport": "Athletics",
+   "born": "1967",
+   "died": "",
+   "games": [
+    1992,
+    1996,
+    2000
+   ],
+   "gold": 4,
+   "silver": 0,
+   "bronze": 0,
+   "known": "Won the 200 and 400 metres in Atlanta in golden shoes.",
+   "photo": ""
+  },
+  {
+   "id": "a-michael-phelps",
+   "name": "Michael Phelps",
+   "country": "United States",
+   "sport": "Swimming",
+   "born": "1985",
+   "died": "",
+   "games": [
+    2000,
+    2004,
+    2008,
+    2012,
+    2016
+   ],
+   "gold": 23,
+   "silver": 3,
+   "bronze": 2,
+   "known": "The most decorated Olympian of all time, with 28 medals.",
+   "photo": ""
+  },
+  {
    "id": "a-mo-farah",
    "name": "Mo Farah",
    "country": "Great Britain",
@@ -2290,6 +2053,180 @@
    "silver": 0,
    "bronze": 0,
    "known": "Won the 5000 and 10,000 metres at two Games.",
+   "photo": ""
+  },
+  {
+   "id": "a-muhammad-ali",
+   "name": "Muhammad Ali",
+   "country": "United States",
+   "sport": "Boxing",
+   "born": "1942",
+   "died": "2016",
+   "games": [
+    1960
+   ],
+   "gold": 1,
+   "silver": 0,
+   "bronze": 0,
+   "known": "Won gold as Cassius Clay; later world heavyweight champion and lit the cauldron in 1996.",
+   "photo": ""
+  },
+  {
+   "id": "a-nadia-comaneci",
+   "name": "Nadia Comăneci",
+   "country": "Romania",
+   "sport": "Gymnastics",
+   "born": "1961",
+   "died": "",
+   "games": [
+    1976,
+    1980
+   ],
+   "gold": 5,
+   "silver": 3,
+   "bronze": 1,
+   "known": "First gymnast to score a perfect 10 at the Olympics.",
+   "photo": ""
+  },
+  {
+   "id": "a-naim-suleymanoglu",
+   "name": "Naim Süleymanoğlu",
+   "country": "Turkey",
+   "sport": "Weightlifting",
+   "born": "1967",
+   "died": "2017",
+   "games": [
+    1988,
+    1992,
+    1996
+   ],
+   "gold": 3,
+   "silver": 0,
+   "bronze": 0,
+   "known": "Pocket Hercules, the first weightlifter to win three Olympic golds.",
+   "photo": ""
+  },
+  {
+   "id": "a-nawal-el-moutawakel",
+   "name": "Nawal El Moutawakel",
+   "country": "Morocco",
+   "sport": "Athletics",
+   "born": "1962",
+   "died": "",
+   "games": [
+    1984
+   ],
+   "gold": 1,
+   "silver": 0,
+   "bronze": 0,
+   "known": "First Muslim woman from Africa to win Olympic gold.",
+   "photo": ""
+  },
+  {
+   "id": "a-nedo-nadi",
+   "name": "Nedo Nadi",
+   "country": "Italy",
+   "sport": "Fencing",
+   "born": "1894",
+   "died": "1940",
+   "games": [
+    1912,
+    1920
+   ],
+   "gold": 6,
+   "silver": 0,
+   "bronze": 0,
+   "known": "Won five fencing golds at the 1920 Games.",
+   "photo": ""
+  },
+  {
+   "id": "a-novak-djokovic",
+   "name": "Novak Djokovic",
+   "country": "Serbia",
+   "sport": "Tennis",
+   "born": "1987",
+   "died": "",
+   "games": [
+    2008,
+    2012,
+    2016,
+    2020,
+    2024
+   ],
+   "gold": 1,
+   "silver": 0,
+   "bronze": 1,
+   "known": "Won Olympic gold in 2024 to complete his career Golden Slam.",
+   "photo": ""
+  },
+  {
+   "id": "a-olga-korbut",
+   "name": "Olga Korbut",
+   "country": "Soviet Union",
+   "sport": "Gymnastics",
+   "born": "1955",
+   "died": "",
+   "games": [
+    1972,
+    1976
+   ],
+   "gold": 4,
+   "silver": 2,
+   "bronze": 0,
+   "known": "Brought new daring moves and huge popularity to gymnastics.",
+   "photo": ""
+  },
+  {
+   "id": "a-paavo-nurmi",
+   "name": "Paavo Nurmi",
+   "country": "Finland",
+   "sport": "Athletics",
+   "born": "1897",
+   "died": "1973",
+   "games": [
+    1920,
+    1924,
+    1928
+   ],
+   "gold": 9,
+   "silver": 3,
+   "bronze": 0,
+   "known": "The Flying Finn, who ran with a stopwatch in his hand.",
+   "photo": ""
+  },
+  {
+   "id": "a-ray-ewry",
+   "name": "Ray Ewry",
+   "country": "United States",
+   "sport": "Athletics",
+   "born": "1873",
+   "died": "1937",
+   "games": [
+    1900,
+    1904,
+    1908
+   ],
+   "gold": 8,
+   "silver": 0,
+   "bronze": 0,
+   "known": "King of the standing jumps, despite having had polio as a child.",
+   "photo": ""
+  },
+  {
+   "id": "a-sebastian-coe",
+   "name": "Sebastian Coe",
+   "country": "Great Britain",
+   "sport": "Athletics",
+   "born": "1956",
+   "died": "",
+   "games": [
+    1980,
+    1984
+   ],
+   "gold": 2,
+   "silver": 2,
+   "bronze": 0,
+   "known": "Two-time 1500 metres champion; later led the London 2012 organising committee.",
    "photo": ""
   },
   {
@@ -2330,110 +2267,89 @@
    "photo": ""
   },
   {
-   "id": "a-katie-ledecky",
-   "name": "Katie Ledecky",
-   "country": "United States",
-   "sport": "Swimming",
-   "born": "1997",
-   "died": "",
-   "games": [
-    2012,
-    2016,
-    2020,
-    2024
-   ],
-   "gold": 9,
-   "silver": 4,
-   "bronze": 1,
-   "known": "Distance freestyle champion at four Games in a row.",
-   "photo": ""
-  },
-  {
-   "id": "a-elaine-thompson-herah",
-   "name": "Elaine Thompson-Herah",
-   "country": "Jamaica",
+   "id": "a-sohn-kee-chung",
+   "name": "Sohn Kee-chung",
+   "country": "Korea",
    "sport": "Athletics",
-   "born": "1992",
-   "died": "",
+   "born": "1912",
+   "died": "2002",
    "games": [
-    2016,
-    2020
-   ],
-   "gold": 5,
-   "silver": 1,
-   "bronze": 0,
-   "known": "Won the 100 and 200 metres at two Games.",
-   "photo": ""
-  },
-  {
-   "id": "a-allyson-felix",
-   "name": "Allyson Felix",
-   "country": "United States",
-   "sport": "Athletics",
-   "born": "1985",
-   "died": "",
-   "games": [
-    2004,
-    2008,
-    2012,
-    2016,
-    2020
-   ],
-   "gold": 7,
-   "silver": 3,
-   "bronze": 1,
-   "known": "The most decorated American track and field athlete.",
-   "photo": ""
-  },
-  {
-   "id": "a-busenaz-surmeneli",
-   "name": "Busenaz Sürmeneli",
-   "country": "Turkey",
-   "sport": "Boxing",
-   "born": "1998",
-   "died": "",
-   "games": [
-    2020,
-    2024
+    1936
    ],
    "gold": 1,
    "silver": 0,
    "bronze": 0,
-   "known": "Won Turkey's first Olympic boxing gold.",
+   "known": "Korean marathon champion forced to run for Japan; he carried the torch at Seoul 1988.",
    "photo": ""
   },
   {
-   "id": "a-leon-marchand",
-   "name": "Léon Marchand",
-   "country": "France",
-   "sport": "Swimming",
-   "born": "2002",
+   "id": "a-spyridon-louis",
+   "name": "Spyridon Louis",
+   "country": "Greece",
+   "sport": "Athletics",
+   "born": "1873",
+   "died": "1940",
+   "games": [
+    1896
+   ],
+   "gold": 1,
+   "silver": 0,
+   "bronze": 0,
+   "known": "Won the first modern Olympic marathon and became a Greek national hero.",
+   "photo": ""
+  },
+  {
+   "id": "a-steve-ovett",
+   "name": "Steve Ovett",
+   "country": "Great Britain",
+   "sport": "Athletics",
+   "born": "1955",
    "died": "",
    "games": [
-    2020,
-    2024
+    1976,
+    1980,
+    1984
    ],
-   "gold": 4,
+   "gold": 1,
    "silver": 0,
    "bronze": 1,
-   "known": "Won four individual golds at his home Games in Paris.",
+   "known": "Coe's great rival, winner of the 1980 800 metres.",
    "photo": ""
   },
   {
-   "id": "a-armand-duplantis",
-   "name": "Armand Duplantis",
-   "country": "Sweden",
-   "sport": "Athletics",
-   "born": "1999",
+   "id": "a-steve-redgrave",
+   "name": "Steve Redgrave",
+   "country": "Great Britain",
+   "sport": "Rowing",
+   "born": "1962",
    "died": "",
    "games": [
-    2020,
-    2024
+    1984,
+    1988,
+    1992,
+    1996,
+    2000
+   ],
+   "gold": 5,
+   "silver": 0,
+   "bronze": 1,
+   "known": "Won rowing gold at five Games in a row.",
+   "photo": ""
+  },
+  {
+   "id": "a-suzanne-lenglen",
+   "name": "Suzanne Lenglen",
+   "country": "France",
+   "sport": "Tennis",
+   "born": "1899",
+   "died": "1938",
+   "games": [
+    1920
    ],
    "gold": 2,
    "silver": 0,
-   "bronze": 0,
-   "known": "Pole vault world record holder, Mondo.",
+   "bronze": 1,
+   "known": "French tennis star who changed women's tennis fashion and style.",
    "photo": ""
   },
   {
@@ -2457,23 +2373,108 @@
    "photo": ""
   },
   {
-   "id": "a-novak-djokovic",
-   "name": "Novak Djokovic",
-   "country": "Serbia",
-   "sport": "Tennis",
-   "born": "1987",
+   "id": "a-teofilo-stevenson",
+   "name": "Teófilo Stevenson",
+   "country": "Cuba",
+   "sport": "Boxing",
+   "born": "1952",
+   "died": "2012",
+   "games": [
+    1972,
+    1976,
+    1980
+   ],
+   "gold": 3,
+   "silver": 0,
+   "bronze": 0,
+   "known": "Heavyweight champion who turned down professional offers.",
+   "photo": ""
+  },
+  {
+   "id": "a-tommie-smith",
+   "name": "Tommie Smith",
+   "country": "United States",
+   "sport": "Athletics",
+   "born": "1944",
    "died": "",
    "games": [
-    2008,
-    2012,
-    2016,
-    2020,
-    2024
+    1968
    ],
    "gold": 1,
    "silver": 0,
+   "bronze": 0,
+   "known": "200 metres champion who raised a gloved fist on the podium.",
+   "photo": ""
+  },
+  {
+   "id": "a-usain-bolt",
+   "name": "Usain Bolt",
+   "country": "Jamaica",
+   "sport": "Athletics",
+   "born": "1986",
+   "died": "",
+   "games": [
+    2004,
+    2008,
+    2012,
+    2016
+   ],
+   "gold": 8,
+   "silver": 0,
+   "bronze": 0,
+   "known": "Won the 100 and 200 metres at three Games in a row.",
+   "photo": ""
+  },
+  {
+   "id": "a-vera-caslavska",
+   "name": "Věra Čáslavská",
+   "country": "Czechoslovakia",
+   "sport": "Gymnastics",
+   "born": "1942",
+   "died": "2016",
+   "games": [
+    1960,
+    1964,
+    1968
+   ],
+   "gold": 7,
+   "silver": 4,
+   "bronze": 0,
+   "known": "Gymnastics champion who protested the Soviet invasion on the podium.",
+   "photo": ""
+  },
+  {
+   "id": "a-vitaly-scherbo",
+   "name": "Vitaly Scherbo",
+   "country": "Belarus",
+   "sport": "Gymnastics",
+   "born": "1972",
+   "died": "",
+   "games": [
+    1992,
+    1996
+   ],
+   "gold": 6,
+   "silver": 0,
+   "bronze": 4,
+   "known": "Won six golds in Barcelona for the Unified Team.",
+   "photo": ""
+  },
+  {
+   "id": "a-wilma-rudolph",
+   "name": "Wilma Rudolph",
+   "country": "United States",
+   "sport": "Athletics",
+   "born": "1940",
+   "died": "1994",
+   "games": [
+    1956,
+    1960
+   ],
+   "gold": 3,
+   "silver": 0,
    "bronze": 1,
-   "known": "Won Olympic gold in 2024 to complete his career Golden Slam.",
+   "known": "Overcame polio to become the fastest woman in the world.",
    "photo": ""
   },
   {
@@ -2495,6 +2496,1156 @@
    "bronze": 0,
    "known": "Won pistol silver in 2024 and became a worldwide internet sensation.",
    "photo": ""
+  }
+ ],
+ "records": [
+  {
+   "id": "r-athletics-men-10-000-m",
+   "sport": "Athletics",
+   "event": "10,000 m",
+   "gender": "Men",
+   "mark": "26:11.00",
+   "athlete": "Joshua Cheptegei",
+   "country": "Uganda",
+   "date": "7 Oct 2020",
+   "year": 2020,
+   "place": "Valencia, Spain",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-men-100-m",
+   "sport": "Athletics",
+   "event": "100 m",
+   "gender": "Men",
+   "mark": "9.58",
+   "athlete": "Usain Bolt",
+   "country": "Jamaica",
+   "date": "16 Aug 2009",
+   "year": 2009,
+   "place": "Berlin, Germany",
+   "olympic": null,
+   "notes": "At Beijing 2008 Bolt won in a then world record 9.69."
+  },
+  {
+   "id": "r-athletics-men-110-m-hurdles",
+   "sport": "Athletics",
+   "event": "110 m hurdles",
+   "gender": "Men",
+   "mark": "12.75",
+   "athlete": "Ja'Kobe Tharp",
+   "country": "United States",
+   "date": "10 Jun 2026",
+   "year": 2026,
+   "place": "Eugene, United States",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-men-1500-m",
+   "sport": "Athletics",
+   "event": "1500 m",
+   "gender": "Men",
+   "mark": "3:26.00",
+   "athlete": "Hicham El Guerrouj",
+   "country": "Morocco",
+   "date": "14 Jul 1998",
+   "year": 1998,
+   "place": "Rome, Italy",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-men-20-km-race-walk",
+   "sport": "Athletics",
+   "event": "20 km race walk",
+   "gender": "Men",
+   "mark": "1:16:10",
+   "athlete": "Toshikazu Yamanishi",
+   "country": "Japan",
+   "date": "16 Feb 2025",
+   "year": 2025,
+   "place": "Kobe, Japan",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-men-200-m",
+   "sport": "Athletics",
+   "event": "200 m",
+   "gender": "Men",
+   "mark": "19.19",
+   "athlete": "Usain Bolt",
+   "country": "Jamaica",
+   "date": "20 Aug 2009",
+   "year": 2009,
+   "place": "Berlin, Germany",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-men-3000-m-steeplechase",
+   "sport": "Athletics",
+   "event": "3000 m steeplechase",
+   "gender": "Men",
+   "mark": "7:52.11",
+   "athlete": "Lamecha Girma",
+   "country": "Ethiopia",
+   "date": "9 Jun 2023",
+   "year": 2023,
+   "place": "Paris, France",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-men-4-x-100-m-relay",
+   "sport": "Athletics",
+   "event": "4 × 100 m relay",
+   "gender": "Men",
+   "mark": "36.84",
+   "athlete": "Nesta Carter, Michael Frater, Yohan Blake, Usain Bolt",
+   "country": "Jamaica",
+   "date": "11 Aug 2012",
+   "year": 2012,
+   "place": "London, United Kingdom",
+   "olympic": 2012,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-men-4-x-400-m-relay",
+   "sport": "Athletics",
+   "event": "4 × 400 m relay",
+   "gender": "Men",
+   "mark": "2:54.29",
+   "athlete": "Andrew Valmon, Quincy Watts, Butch Reynolds, Michael Johnson",
+   "country": "United States",
+   "date": "22 Aug 1993",
+   "year": 1993,
+   "place": "Stuttgart, Germany",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-men-400-m",
+   "sport": "Athletics",
+   "event": "400 m",
+   "gender": "Men",
+   "mark": "43.03",
+   "athlete": "Wayde van Niekerk",
+   "country": "South Africa",
+   "date": "14 Aug 2016",
+   "year": 2016,
+   "place": "Rio de Janeiro, Brazil",
+   "olympic": 2016,
+   "notes": "Run from lane 8, breaking Michael Johnson's 1999 record."
+  },
+  {
+   "id": "r-athletics-men-400-m-hurdles",
+   "sport": "Athletics",
+   "event": "400 m hurdles",
+   "gender": "Men",
+   "mark": "45.80",
+   "athlete": "Alison dos Santos",
+   "country": "Brazil",
+   "date": "27 Aug 2026",
+   "year": 2026,
+   "place": "Zurich, Switzerland",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-men-5000-m",
+   "sport": "Athletics",
+   "event": "5000 m",
+   "gender": "Men",
+   "mark": "12:35.36",
+   "athlete": "Joshua Cheptegei",
+   "country": "Uganda",
+   "date": "14 Aug 2020",
+   "year": 2020,
+   "place": "Monaco",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-men-800-m",
+   "sport": "Athletics",
+   "event": "800 m",
+   "gender": "Men",
+   "mark": "1:40.91",
+   "athlete": "David Rudisha",
+   "country": "Kenya",
+   "date": "9 Aug 2012",
+   "year": 2012,
+   "place": "London, United Kingdom",
+   "olympic": 2012,
+   "notes": "The only sub-1:41 800 metres ever run."
+  },
+  {
+   "id": "r-athletics-men-decathlon",
+   "sport": "Athletics",
+   "event": "Decathlon",
+   "gender": "Men",
+   "mark": "9126 points",
+   "athlete": "Kevin Mayer",
+   "country": "France",
+   "date": "16 Sep 2018",
+   "year": 2018,
+   "place": "Talence, France",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-men-discus-throw",
+   "sport": "Athletics",
+   "event": "Discus throw",
+   "gender": "Men",
+   "mark": "75.56 m",
+   "athlete": "Mykolas Alekna",
+   "country": "Lithuania",
+   "date": "13 Apr 2025",
+   "year": 2025,
+   "place": "Ramona, United States",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-men-hammer-throw",
+   "sport": "Athletics",
+   "event": "Hammer throw",
+   "gender": "Men",
+   "mark": "86.74 m",
+   "athlete": "Yuriy Sedykh",
+   "country": "Soviet Union",
+   "date": "30 Aug 1986",
+   "year": 1986,
+   "place": "Stuttgart, West Germany",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-men-high-jump",
+   "sport": "Athletics",
+   "event": "High jump",
+   "gender": "Men",
+   "mark": "2.45 m",
+   "athlete": "Javier Sotomayor",
+   "country": "Cuba",
+   "date": "27 Jul 1993",
+   "year": 1993,
+   "place": "Salamanca, Spain",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-men-javelin-throw",
+   "sport": "Athletics",
+   "event": "Javelin throw",
+   "gender": "Men",
+   "mark": "98.48 m",
+   "athlete": "Jan Železný",
+   "country": "Czech Republic",
+   "date": "25 May 1996",
+   "year": 1996,
+   "place": "Jena, Germany",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-men-long-jump",
+   "sport": "Athletics",
+   "event": "Long jump",
+   "gender": "Men",
+   "mark": "8.95 m",
+   "athlete": "Mike Powell",
+   "country": "United States",
+   "date": "30 Aug 1991",
+   "year": 1991,
+   "place": "Tokyo, Japan",
+   "olympic": null,
+   "notes": "Broke Bob Beamon's 1968 Olympic record of 8.90 m."
+  },
+  {
+   "id": "r-athletics-men-marathon",
+   "sport": "Athletics",
+   "event": "Marathon",
+   "gender": "Men",
+   "mark": "1:59:30",
+   "athlete": "Sabastian Sawe",
+   "country": "Kenya",
+   "date": "26 Apr 2026",
+   "year": 2026,
+   "place": "London, United Kingdom",
+   "olympic": null,
+   "notes": "The first marathon under two hours in a record-eligible race."
+  },
+  {
+   "id": "r-athletics-men-pole-vault",
+   "sport": "Athletics",
+   "event": "Pole vault",
+   "gender": "Men",
+   "mark": "6.31 m",
+   "athlete": "Armand Duplantis",
+   "country": "Sweden",
+   "date": "12 Mar 2026",
+   "year": 2026,
+   "place": "Uppsala, Sweden",
+   "olympic": null,
+   "notes": "Set indoors. At Paris 2024 Duplantis set a then world record of 6.25 m."
+  },
+  {
+   "id": "r-athletics-men-shot-put",
+   "sport": "Athletics",
+   "event": "Shot put",
+   "gender": "Men",
+   "mark": "23.56 m",
+   "athlete": "Ryan Crouser",
+   "country": "United States",
+   "date": "27 May 2023",
+   "year": 2023,
+   "place": "Los Angeles, United States",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-men-triple-jump",
+   "sport": "Athletics",
+   "event": "Triple jump",
+   "gender": "Men",
+   "mark": "18.29 m",
+   "athlete": "Jonathan Edwards",
+   "country": "Great Britain",
+   "date": "7 Aug 1995",
+   "year": 1995,
+   "place": "Gothenburg, Sweden",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-mixed-4-x-400-m-mixed-relay",
+   "sport": "Athletics",
+   "event": "4 × 400 m mixed relay",
+   "gender": "Mixed",
+   "mark": "3:07.41",
+   "athlete": "Vernon Norwood, Shamier Little, Bryce Deadmon, Kaylyn Brown",
+   "country": "United States",
+   "date": "2 Aug 2024",
+   "year": 2024,
+   "place": "Saint-Denis, France",
+   "olympic": 2024,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-women-10-000-m",
+   "sport": "Athletics",
+   "event": "10,000 m",
+   "gender": "Women",
+   "mark": "28:54.14",
+   "athlete": "Beatrice Chebet",
+   "country": "Kenya",
+   "date": "25 May 2024",
+   "year": 2024,
+   "place": "Eugene, United States",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-women-100-m",
+   "sport": "Athletics",
+   "event": "100 m",
+   "gender": "Women",
+   "mark": "10.49",
+   "athlete": "Florence Griffith Joyner",
+   "country": "United States",
+   "date": "16 Jul 1988",
+   "year": 1988,
+   "place": "Indianapolis, United States",
+   "olympic": null,
+   "notes": "The wind reading for this race has long been doubted."
+  },
+  {
+   "id": "r-athletics-women-100-m-hurdles",
+   "sport": "Athletics",
+   "event": "100 m hurdles",
+   "gender": "Women",
+   "mark": "12.09",
+   "athlete": "Masai Russell",
+   "country": "United States",
+   "date": "27 Aug 2026",
+   "year": 2026,
+   "place": "Zurich, Switzerland",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-women-1500-m",
+   "sport": "Athletics",
+   "event": "1500 m",
+   "gender": "Women",
+   "mark": "3:48.68",
+   "athlete": "Faith Kipyegon",
+   "country": "Kenya",
+   "date": "5 Jul 2025",
+   "year": 2025,
+   "place": "Eugene, United States",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-women-20-km-race-walk",
+   "sport": "Athletics",
+   "event": "20 km race walk",
+   "gender": "Women",
+   "mark": "1:23:39",
+   "athlete": "Elena Lashmanova",
+   "country": "Russia",
+   "date": "9 Jun 2018",
+   "year": 2018,
+   "place": "Cheboksary, Russia",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-women-200-m",
+   "sport": "Athletics",
+   "event": "200 m",
+   "gender": "Women",
+   "mark": "21.34",
+   "athlete": "Florence Griffith Joyner",
+   "country": "United States",
+   "date": "29 Sep 1988",
+   "year": 1988,
+   "place": "Seoul, South Korea",
+   "olympic": 1988,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-women-3000-m-steeplechase",
+   "sport": "Athletics",
+   "event": "3000 m steeplechase",
+   "gender": "Women",
+   "mark": "8:44.32",
+   "athlete": "Beatrice Chepkoech",
+   "country": "Kenya",
+   "date": "20 Jul 2018",
+   "year": 2018,
+   "place": "Monaco",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-women-4-x-100-m-relay",
+   "sport": "Athletics",
+   "event": "4 × 100 m relay",
+   "gender": "Women",
+   "mark": "40.82",
+   "athlete": "Tianna Madison, Allyson Felix, Bianca Knight, Carmelita Jeter",
+   "country": "United States",
+   "date": "10 Aug 2012",
+   "year": 2012,
+   "place": "London, United Kingdom",
+   "olympic": 2012,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-women-4-x-400-m-relay",
+   "sport": "Athletics",
+   "event": "4 × 400 m relay",
+   "gender": "Women",
+   "mark": "3:15.17",
+   "athlete": "Tatyana Ledovskaya, Olga Nazarova, Mariya Pinigina, Olga Bryzgina",
+   "country": "Soviet Union",
+   "date": "1 Oct 1988",
+   "year": 1988,
+   "place": "Seoul, South Korea",
+   "olympic": 1988,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-women-400-m",
+   "sport": "Athletics",
+   "event": "400 m",
+   "gender": "Women",
+   "mark": "47.60",
+   "athlete": "Marita Koch",
+   "country": "East Germany",
+   "date": "6 Oct 1985",
+   "year": 1985,
+   "place": "Canberra, Australia",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-women-400-m-hurdles",
+   "sport": "Athletics",
+   "event": "400 m hurdles",
+   "gender": "Women",
+   "mark": "50.37",
+   "athlete": "Sydney McLaughlin-Levrone",
+   "country": "United States",
+   "date": "8 Aug 2024",
+   "year": 2024,
+   "place": "Saint-Denis, France",
+   "olympic": 2024,
+   "notes": "Her sixth world record in the event."
+  },
+  {
+   "id": "r-athletics-women-5000-m",
+   "sport": "Athletics",
+   "event": "5000 m",
+   "gender": "Women",
+   "mark": "13:58.06",
+   "athlete": "Beatrice Chebet",
+   "country": "Kenya",
+   "date": "5 Jul 2025",
+   "year": 2025,
+   "place": "Eugene, United States",
+   "olympic": null,
+   "notes": "The first women's 5000 metres under 14 minutes."
+  },
+  {
+   "id": "r-athletics-women-800-m",
+   "sport": "Athletics",
+   "event": "800 m",
+   "gender": "Women",
+   "mark": "1:53.28",
+   "athlete": "Jarmila Kratochvílová",
+   "country": "Czechoslovakia",
+   "date": "26 Jul 1983",
+   "year": 1983,
+   "place": "Munich, West Germany",
+   "olympic": null,
+   "notes": "The oldest individual world record in athletics."
+  },
+  {
+   "id": "r-athletics-women-discus-throw",
+   "sport": "Athletics",
+   "event": "Discus throw",
+   "gender": "Women",
+   "mark": "76.80 m",
+   "athlete": "Gabriele Reinsch",
+   "country": "East Germany",
+   "date": "9 Jul 1988",
+   "year": 1988,
+   "place": "Neubrandenburg, East Germany",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-women-hammer-throw",
+   "sport": "Athletics",
+   "event": "Hammer throw",
+   "gender": "Women",
+   "mark": "82.98 m",
+   "athlete": "Anita Włodarczyk",
+   "country": "Poland",
+   "date": "28 Aug 2016",
+   "year": 2016,
+   "place": "Warsaw, Poland",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-women-heptathlon",
+   "sport": "Athletics",
+   "event": "Heptathlon",
+   "gender": "Women",
+   "mark": "7291 points",
+   "athlete": "Jackie Joyner-Kersee",
+   "country": "United States",
+   "date": "24 Sep 1988",
+   "year": 1988,
+   "place": "Seoul, South Korea",
+   "olympic": 1988,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-women-high-jump",
+   "sport": "Athletics",
+   "event": "High jump",
+   "gender": "Women",
+   "mark": "2.10 m",
+   "athlete": "Yaroslava Mahuchikh",
+   "country": "Ukraine",
+   "date": "7 Jul 2024",
+   "year": 2024,
+   "place": "Paris, France",
+   "olympic": null,
+   "notes": "Set at a Diamond League meeting, a month before the Paris Olympics."
+  },
+  {
+   "id": "r-athletics-women-javelin-throw",
+   "sport": "Athletics",
+   "event": "Javelin throw",
+   "gender": "Women",
+   "mark": "72.28 m",
+   "athlete": "Barbora Špotáková",
+   "country": "Czech Republic",
+   "date": "13 Sep 2008",
+   "year": 2008,
+   "place": "Stuttgart, Germany",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-women-long-jump",
+   "sport": "Athletics",
+   "event": "Long jump",
+   "gender": "Women",
+   "mark": "7.52 m",
+   "athlete": "Galina Chistyakova",
+   "country": "Soviet Union",
+   "date": "11 Jun 1988",
+   "year": 1988,
+   "place": "Leningrad, Soviet Union",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-women-marathon",
+   "sport": "Athletics",
+   "event": "Marathon",
+   "gender": "Women",
+   "mark": "2:09:56",
+   "athlete": "Ruth Chepngetich",
+   "country": "Kenya",
+   "date": "13 Oct 2024",
+   "year": 2024,
+   "place": "Chicago, United States",
+   "olympic": null,
+   "notes": "Set in a race with men. The women-only record is 2:15:41 by Tigst Assefa (London, 2026)."
+  },
+  {
+   "id": "r-athletics-women-pole-vault",
+   "sport": "Athletics",
+   "event": "Pole vault",
+   "gender": "Women",
+   "mark": "5.06 m",
+   "athlete": "Yelena Isinbayeva",
+   "country": "Russia",
+   "date": "28 Aug 2009",
+   "year": 2009,
+   "place": "Zurich, Switzerland",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-women-shot-put",
+   "sport": "Athletics",
+   "event": "Shot put",
+   "gender": "Women",
+   "mark": "22.63 m",
+   "athlete": "Natalya Lisovskaya",
+   "country": "Soviet Union",
+   "date": "7 Jun 1987",
+   "year": 1987,
+   "place": "Moscow, Soviet Union",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-athletics-women-triple-jump",
+   "sport": "Athletics",
+   "event": "Triple jump",
+   "gender": "Women",
+   "mark": "15.74 m",
+   "athlete": "Yulimar Rojas",
+   "country": "Venezuela",
+   "date": "20 Mar 2022",
+   "year": 2022,
+   "place": "Belgrade, Serbia",
+   "olympic": null,
+   "notes": "Set indoors. At Tokyo 2020 Rojas jumped a then world record of 15.67 m."
+  },
+  {
+   "id": "r-swimming-men-100-m-backstroke",
+   "sport": "Swimming",
+   "event": "100 m backstroke",
+   "gender": "Men",
+   "mark": "51.60",
+   "athlete": "Thomas Ceccon",
+   "country": "Italy",
+   "date": "20 Jun 2022",
+   "year": 2022,
+   "place": "Budapest, Hungary",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-men-100-m-breaststroke",
+   "sport": "Swimming",
+   "event": "100 m breaststroke",
+   "gender": "Men",
+   "mark": "56.88",
+   "athlete": "Adam Peaty",
+   "country": "Great Britain",
+   "date": "21 Jul 2019",
+   "year": 2019,
+   "place": "Gwangju, South Korea",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-men-100-m-butterfly",
+   "sport": "Swimming",
+   "event": "100 m butterfly",
+   "gender": "Men",
+   "mark": "49.45",
+   "athlete": "Caeleb Dressel",
+   "country": "United States",
+   "date": "31 Jul 2021",
+   "year": 2021,
+   "place": "Tokyo, Japan",
+   "olympic": 2020,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-men-100-m-freestyle",
+   "sport": "Swimming",
+   "event": "100 m freestyle",
+   "gender": "Men",
+   "mark": "46.40",
+   "athlete": "Pan Zhanle",
+   "country": "China",
+   "date": "31 Jul 2024",
+   "year": 2024,
+   "place": "Paris, France",
+   "olympic": 2024,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-men-1500-m-freestyle",
+   "sport": "Swimming",
+   "event": "1500 m freestyle",
+   "gender": "Men",
+   "mark": "14:26.79",
+   "athlete": "Johannes Liebmann",
+   "country": "Germany",
+   "date": "15 Aug 2026",
+   "year": 2026,
+   "place": "Paris, France",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-men-200-m-backstroke",
+   "sport": "Swimming",
+   "event": "200 m backstroke",
+   "gender": "Men",
+   "mark": "1:51.92",
+   "athlete": "Aaron Peirsol",
+   "country": "United States",
+   "date": "31 Jul 2009",
+   "year": 2009,
+   "place": "Rome, Italy",
+   "olympic": null,
+   "notes": "Set in a polyurethane super suit, banned from 2010."
+  },
+  {
+   "id": "r-swimming-men-200-m-breaststroke",
+   "sport": "Swimming",
+   "event": "200 m breaststroke",
+   "gender": "Men",
+   "mark": "2:04.83",
+   "athlete": "Shin Ohashi",
+   "country": "Japan",
+   "date": "24 Sep 2026",
+   "year": 2026,
+   "place": "Tokyo, Japan",
+   "olympic": null,
+   "notes": "Set at the Asian Games."
+  },
+  {
+   "id": "r-swimming-men-200-m-butterfly",
+   "sport": "Swimming",
+   "event": "200 m butterfly",
+   "gender": "Men",
+   "mark": "1:50.34",
+   "athlete": "Kristóf Milák",
+   "country": "Hungary",
+   "date": "21 Jun 2022",
+   "year": 2022,
+   "place": "Budapest, Hungary",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-men-200-m-freestyle",
+   "sport": "Swimming",
+   "event": "200 m freestyle",
+   "gender": "Men",
+   "mark": "1:42.00",
+   "athlete": "Paul Biedermann",
+   "country": "Germany",
+   "date": "28 Jul 2009",
+   "year": 2009,
+   "place": "Rome, Italy",
+   "olympic": null,
+   "notes": "Set in a polyurethane super suit, banned from 2010."
+  },
+  {
+   "id": "r-swimming-men-200-m-individual-medley",
+   "sport": "Swimming",
+   "event": "200 m individual medley",
+   "gender": "Men",
+   "mark": "1:52.69",
+   "athlete": "Léon Marchand",
+   "country": "France",
+   "date": "30 Jul 2025",
+   "year": 2025,
+   "place": "Singapore",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-men-4-x-100-m-freestyle-relay",
+   "sport": "Swimming",
+   "event": "4 × 100 m freestyle relay",
+   "gender": "Men",
+   "mark": "3:08.24",
+   "athlete": "Michael Phelps, Garrett Weber-Gale, Cullen Jones, Jason Lezak",
+   "country": "United States",
+   "date": "11 Aug 2008",
+   "year": 2008,
+   "place": "Beijing, China",
+   "olympic": 2008,
+   "notes": "Jason Lezak's anchor leg overtook France at the finish."
+  },
+  {
+   "id": "r-swimming-men-4-x-100-m-medley-relay",
+   "sport": "Swimming",
+   "event": "4 × 100 m medley relay",
+   "gender": "Men",
+   "mark": "3:26.78",
+   "athlete": "Ryan Murphy, Michael Andrew, Caeleb Dressel, Zach Apple",
+   "country": "United States",
+   "date": "1 Aug 2021",
+   "year": 2021,
+   "place": "Tokyo, Japan",
+   "olympic": 2020,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-men-4-x-200-m-freestyle-relay",
+   "sport": "Swimming",
+   "event": "4 × 200 m freestyle relay",
+   "gender": "Men",
+   "mark": "6:58.55",
+   "athlete": "Michael Phelps, Ricky Berens, David Walters, Ryan Lochte",
+   "country": "United States",
+   "date": "31 Jul 2009",
+   "year": 2009,
+   "place": "Rome, Italy",
+   "olympic": null,
+   "notes": "Set in polyurethane super suits, banned from 2010."
+  },
+  {
+   "id": "r-swimming-men-400-m-freestyle",
+   "sport": "Swimming",
+   "event": "400 m freestyle",
+   "gender": "Men",
+   "mark": "3:39.96",
+   "athlete": "Lukas Märtens",
+   "country": "Germany",
+   "date": "12 Apr 2025",
+   "year": 2025,
+   "place": "Stockholm, Sweden",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-men-400-m-individual-medley",
+   "sport": "Swimming",
+   "event": "400 m individual medley",
+   "gender": "Men",
+   "mark": "4:02.50",
+   "athlete": "Léon Marchand",
+   "country": "France",
+   "date": "23 Jul 2023",
+   "year": 2023,
+   "place": "Fukuoka, Japan",
+   "olympic": null,
+   "notes": "Broke Michael Phelps's record from the 2008 Olympics."
+  },
+  {
+   "id": "r-swimming-men-50-m-freestyle",
+   "sport": "Swimming",
+   "event": "50 m freestyle",
+   "gender": "Men",
+   "mark": "20.88",
+   "athlete": "Cameron McEvoy",
+   "country": "Australia",
+   "date": "20 Mar 2026",
+   "year": 2026,
+   "place": "Shenzhen, China",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-men-800-m-freestyle",
+   "sport": "Swimming",
+   "event": "800 m freestyle",
+   "gender": "Men",
+   "mark": "7:32.12",
+   "athlete": "Zhang Lin",
+   "country": "China",
+   "date": "29 Jul 2009",
+   "year": 2009,
+   "place": "Rome, Italy",
+   "olympic": null,
+   "notes": "Set in a polyurethane super suit, banned from 2010."
+  },
+  {
+   "id": "r-swimming-mixed-4-x-100-m-mixed-medley-relay",
+   "sport": "Swimming",
+   "event": "4 × 100 m mixed medley relay",
+   "gender": "Mixed",
+   "mark": "3:36.70",
+   "athlete": "Will Modglin, Van Mathias, Gretchen Walsh, Kate Douglass",
+   "country": "United States",
+   "date": "12 Aug 2026",
+   "year": 2026,
+   "place": "Irvine, United States",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-women-100-m-backstroke",
+   "sport": "Swimming",
+   "event": "100 m backstroke",
+   "gender": "Women",
+   "mark": "57.13",
+   "athlete": "Regan Smith",
+   "country": "United States",
+   "date": "18 Jun 2024",
+   "year": 2024,
+   "place": "Indianapolis, United States",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-women-100-m-breaststroke",
+   "sport": "Swimming",
+   "event": "100 m breaststroke",
+   "gender": "Women",
+   "mark": "1:04.13",
+   "athlete": "Lilly King",
+   "country": "United States",
+   "date": "25 Jul 2017",
+   "year": 2017,
+   "place": "Budapest, Hungary",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-women-100-m-butterfly",
+   "sport": "Swimming",
+   "event": "100 m butterfly",
+   "gender": "Women",
+   "mark": "54.33",
+   "athlete": "Gretchen Walsh",
+   "country": "United States",
+   "date": "2 May 2026",
+   "year": 2026,
+   "place": "Fort Lauderdale, United States",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-women-100-m-freestyle",
+   "sport": "Swimming",
+   "event": "100 m freestyle",
+   "gender": "Women",
+   "mark": "51.68",
+   "athlete": "Marrit Steenbergen",
+   "country": "Netherlands",
+   "date": "27 Jun 2026",
+   "year": 2026,
+   "place": "Rome, Italy",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-women-1500-m-freestyle",
+   "sport": "Swimming",
+   "event": "1500 m freestyle",
+   "gender": "Women",
+   "mark": "15:20.48",
+   "athlete": "Katie Ledecky",
+   "country": "United States",
+   "date": "16 May 2018",
+   "year": 2018,
+   "place": "Indianapolis, United States",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-women-200-m-backstroke",
+   "sport": "Swimming",
+   "event": "200 m backstroke",
+   "gender": "Women",
+   "mark": "2:03.14",
+   "athlete": "Kaylee McKeown",
+   "country": "Australia",
+   "date": "10 Mar 2023",
+   "year": 2023,
+   "place": "Sydney, Australia",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-women-200-m-breaststroke",
+   "sport": "Swimming",
+   "event": "200 m breaststroke",
+   "gender": "Women",
+   "mark": "2:17.55",
+   "athlete": "Evgeniia Chikunova",
+   "country": "Russia",
+   "date": "21 Apr 2023",
+   "year": 2023,
+   "place": "Kazan, Russia",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-women-200-m-butterfly",
+   "sport": "Swimming",
+   "event": "200 m butterfly",
+   "gender": "Women",
+   "mark": "2:01.65",
+   "athlete": "Summer McIntosh",
+   "country": "Canada",
+   "date": "5 Jul 2026",
+   "year": 2026,
+   "place": "Montreal, Canada",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-women-200-m-freestyle",
+   "sport": "Swimming",
+   "event": "200 m freestyle",
+   "gender": "Women",
+   "mark": "1:52.23",
+   "athlete": "Ariarne Titmus",
+   "country": "Australia",
+   "date": "12 Jun 2024",
+   "year": 2024,
+   "place": "Brisbane, Australia",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-women-200-m-individual-medley",
+   "sport": "Swimming",
+   "event": "200 m individual medley",
+   "gender": "Women",
+   "mark": "2:05.70",
+   "athlete": "Summer McIntosh",
+   "country": "Canada",
+   "date": "9 Jun 2025",
+   "year": 2025,
+   "place": "Victoria, Canada",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-women-4-x-100-m-freestyle-relay",
+   "sport": "Swimming",
+   "event": "4 × 100 m freestyle relay",
+   "gender": "Women",
+   "mark": "3:27.96",
+   "athlete": "Mollie O'Callaghan, Shayna Jack, Meg Harris, Emma McKeon",
+   "country": "Australia",
+   "date": "23 Jul 2023",
+   "year": 2023,
+   "place": "Fukuoka, Japan",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-women-4-x-100-m-medley-relay",
+   "sport": "Swimming",
+   "event": "4 × 100 m medley relay",
+   "gender": "Women",
+   "mark": "3:49.34",
+   "athlete": "Regan Smith, Kate Douglass, Gretchen Walsh, Torri Huske",
+   "country": "United States",
+   "date": "3 Aug 2025",
+   "year": 2025,
+   "place": "Singapore",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-women-4-x-200-m-freestyle-relay",
+   "sport": "Swimming",
+   "event": "4 × 200 m freestyle relay",
+   "gender": "Women",
+   "mark": "7:37.50",
+   "athlete": "Mollie O'Callaghan, Shayna Jack, Brianna Throssell, Ariarne Titmus",
+   "country": "Australia",
+   "date": "27 Jul 2023",
+   "year": 2023,
+   "place": "Fukuoka, Japan",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-women-400-m-freestyle",
+   "sport": "Swimming",
+   "event": "400 m freestyle",
+   "gender": "Women",
+   "mark": "3:54.18",
+   "athlete": "Summer McIntosh",
+   "country": "Canada",
+   "date": "7 Jun 2025",
+   "year": 2025,
+   "place": "Victoria, Canada",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-women-400-m-individual-medley",
+   "sport": "Swimming",
+   "event": "400 m individual medley",
+   "gender": "Women",
+   "mark": "4:23.65",
+   "athlete": "Summer McIntosh",
+   "country": "Canada",
+   "date": "11 Jun 2025",
+   "year": 2025,
+   "place": "Victoria, Canada",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-women-50-m-freestyle",
+   "sport": "Swimming",
+   "event": "50 m freestyle",
+   "gender": "Women",
+   "mark": "23.19",
+   "athlete": "Kate Douglass",
+   "country": "United States",
+   "date": "15 Aug 2026",
+   "year": 2026,
+   "place": "Irvine, United States",
+   "olympic": null,
+   "notes": ""
+  },
+  {
+   "id": "r-swimming-women-800-m-freestyle",
+   "sport": "Swimming",
+   "event": "800 m freestyle",
+   "gender": "Women",
+   "mark": "8:04.12",
+   "athlete": "Katie Ledecky",
+   "country": "United States",
+   "date": "3 May 2025",
+   "year": 2025,
+   "place": "Fort Lauderdale, United States",
+   "olympic": null,
+   "notes": ""
   }
  ]
 }
